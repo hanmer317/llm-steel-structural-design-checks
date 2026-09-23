@@ -1,0 +1,58 @@
+{
+  "schema_name": "acc.comparison_results",
+  "schema_version": "1.0.0",
+  "case_id": "C001",
+  "comparison_version": "v1",
+  "run_id": "C001-gpt6-logic-001",
+  "response_id": "C001-gpt6-logic-001",
+  "task_level": "logic",
+  "source": {
+    "path": "../../../../originals/comparison_results/GPT 6 comparison.xlsx",
+    "sha256": "9fd76c00e74a2f615dc8c9f2f46c46d5e90e8eb17e274f2585bb386295f1a4fd",
+    "sheet": "Comparison List",
+    "header_row": 1
+  },
+  "association": {
+    "basis": "Supplied filename/model label, Case ID and Assessment Level; not an exact API-run identifier in the source workbook.",
+    "historical_run_link_verified": false,
+    "criteria_snapshot": "v1",
+    "historical_criteria_version_verified": false
+  },
+  "field_map": {
+    "case_id": "Case ID",
+    "item_id": "Final Item ID",
+    "case_sections": "Case section(s)",
+    "assessment_level": "Assessment Level",
+    "dimension": "Dimension",
+    "assessment_item": "Final Assessment Item",
+    "gold_answer": "Gold Answer",
+    "llm_answer_evidence": "LLM Answer / Evidence",
+    "score": "Score",
+    "accuracy_counted": "Accuracy Counted",
+    "marking_reason": "Marking Reason / Observed Discrepancy",
+    "engineering_impact": "Engineering Impact",
+    "engineering_impact_reason": "Engineering Impact Reason",
+    "reviewer_note": "Reviewer Note",
+    "evidence_flag": "Evidence Flag"
+  },
+  "records": [
+    {
+      "case_id": "C001",
+      "item_id": "C001-L-001",
+      "case_sections": "2. Reference Solution — overall scope",
+      "assessment_level": "Logic-level",
+      "dimension": "Scope of Design Checks",
+      "assessment_item": "Identify the complete required scope of design checks for the case.",
+      "gold_answer": "Requirement\nIdentify the complete required verification scope, including missing required checks and any material over-scope.\n\nReference solution\nRequired scope: (A) beam properties; (B) design bending moment; (C) Case 1 bottom-flange load; (D) Case 2 top-flange load.",
+      "llm_answer_evidence": "Response\nSection data and classification; design action/strength calculation establishes the bending action; separate Bottom flange loading and Top flange loading LTB sections; final conclusion compares both cases.\nExtra scope\nCross-section strength checks beyond the minimal A–D outline.\n\nEvidence type\nDirect / not matched\n\nStatus\nIncorrect — materially overextended scope. All required checks are present, but the response substantially broadens the intended benchmark scope.",
+      "score": 0,
+      "accuracy_counted": "Yes",
+      "marking_reason": "Judgment\nIncorrect — materially overextended scope. All required checks are present, but the response substantially broadens the intended benchmark scope.\n\nCounting\nAccuracy Counted = Yes because this is an independent assessed discrepancy.",
+      "engineering_impact": "Negligible",
+      "engineering_impact_reason": "Mechanism\nThe response materially extends the benchmark scope with additional verification branches, but the required Gold checks remain intact.\n\nConsequence\nThe benchmark scope is distorted, but no direct reduction in structural safety margin is established; therefore Negligible.",
+      "reviewer_note": "N.A.",
+      "evidence_flag": null,
+      "_source_row": 37
+    }
+  ]
+}

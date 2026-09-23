@@ -1,0 +1,714 @@
+{
+  "schema_name": "acc.section_document",
+  "schema_version": "2.0.0",
+  "case_id": "C001",
+  "document_type": "human_documentation",
+  "title": "Beam with end restraint to bottom flange only",
+  "source": {
+    "filename": "C001 Documentation_v5.docx",
+    "archive_path": "../../../originals/documentation/C001 Documentation_v5.docx",
+    "publication": "SCI P360 - Stability of Steel Beams and Columns",
+    "worked_example": "1",
+    "printed_pages": "85-87",
+    "pdf_pages": "101-103"
+  },
+  "preamble": [
+    {
+      "id": "C001-B000",
+      "type": "text",
+      "text": "C001 Documentation"
+    }
+  ],
+  "sections": [
+    {
+      "type": "section",
+      "section_id": "0",
+      "title": "Case Information",
+      "level": 1,
+      "role": "case_information",
+      "content": [
+        {
+          "id": "C001-B002",
+          "type": "text",
+          "text": "Case ID: C001\nTitle: Beam with end restraint to bottom flange only\nSource: SCI P360 - Stability of Steel Beams and Columns\nWorked Example: 1\nSource pages: Printed pp. 85-87; PDF pp. 101-103"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "section_id": "1",
+      "title": "Problem Definition",
+      "level": 1,
+      "role": "problem_definition",
+      "content": [
+        {
+          "type": "section",
+          "section_id": "1.1",
+          "title": "Problem Description",
+          "level": 2,
+          "role": "problem_definition",
+          "content": [
+            {
+              "id": "C001-B005",
+              "type": "source_location",
+              "text": "Source location: Section 1.1"
+            },
+            {
+              "id": "C001-B006",
+              "type": "text",
+              "text": "This example illustrates the calculation of the design buckling resistance moment for a beam with end restraint to the bottom flange only and considers the effect of destabilizing load. The beam is subject to a central point load and is supported at either end on masonry walls spaced 7 m apart. Two cases are considered:"
+            },
+            {
+              "id": "C001-B007",
+              "type": "text",
+              "text": "Case 1: the load is suspended from the bottom flange of the beam."
+            },
+            {
+              "id": "C001-B008",
+              "type": "text",
+              "text": "Case 2: the load is applied at the level of the top flange of the beam."
+            },
+            {
+              "id": "C001-B009",
+              "type": "text",
+              "text": "Positive connection is made between the beam and the walls by bolting the bottom flange of the beam to a plate fixed on the top of the wall, as illustrated below."
+            },
+            {
+              "id": "C001-B010",
+              "type": "text",
+              "spans": [
+                {
+                  "type": "text",
+                  "text": "The beam is a 305 x 165 x 46 UKB, grade S275, and the design value of the applied load "
+                },
+                {
+                  "type": "equation",
+                  "equation_id": "C001-E001",
+                  "latex": "F_{Ed}",
+                  "display": false
+                },
+                {
+                  "type": "text",
+                  "text": " is 55 kN. (An allowance for the self-weight of the beam has been made in this value.)"
+                }
+              ]
+            },
+            {
+              "id": "C001-B011",
+              "type": "image",
+              "path": "assets/figure_1_1.png",
+              "caption_block_id": "C001-B012",
+              "description_section_id": "1.2"
+            },
+            {
+              "id": "C001-B012",
+              "type": "caption",
+              "text": "Figure 1.1 – End restraint detail",
+              "image_block_id": "C001-B011"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "section_id": "1.2",
+          "title": "Extracted Information from Figure",
+          "level": 2,
+          "role": "problem_definition",
+          "content": [
+            {
+              "id": "C001-B014",
+              "type": "source_location",
+              "text": "Source location: Figure 1.1 - End restraint detail"
+            },
+            {
+              "id": "C001-B015",
+              "type": "list_item",
+              "number": 1,
+              "text": "The figure confirms that the beam is supported at its end on the top of a masonry wall. "
+            },
+            {
+              "id": "C001-B016",
+              "type": "list_item",
+              "number": 2,
+              "text": "The restraint is provided at the bottom-flange level only; no corresponding top-flange restraint is shown. "
+            },
+            {
+              "id": "C001-B017",
+              "type": "list_item",
+              "number": 3,
+              "text": "Vertical fixing elements are shown at the bottom-flange/support interface, consistent with the positive end-restraint arrangement described in the problem statement. "
+            },
+            {
+              "id": "C001-B018",
+              "type": "list_item",
+              "number": 4,
+              "text": "The figure therefore establishes the support and restraint configuration relevant to the lateral-torsional buckling assessment. "
+            },
+            {
+              "id": "C001-B019",
+              "type": "list_item",
+              "number": 5,
+              "text": "No additional numerical dimensions, fixing properties, restraint stiffness, or connection resistance are defined by the figure and should not be inferred from it."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "section_id": "1.3",
+          "title": "Additional Information",
+          "level": 2,
+          "role": "problem_definition",
+          "content": [
+            {
+              "id": "C001-B021",
+              "type": "text",
+              "text": "No additional case-specific input data are specified."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "section_id": "2",
+      "title": "Reference Solution",
+      "level": 1,
+      "role": "reference_solution",
+      "content": [
+        {
+          "type": "section",
+          "section_id": "2.1",
+          "title": "Beam Properties",
+          "level": 2,
+          "role": "reference_solution",
+          "content": [
+            {
+              "id": "C001-B024",
+              "type": "text",
+              "text": "Required beam properties for 305 x 165 x 46 UKB:"
+            },
+            {
+              "id": "C001-B025",
+              "type": "table",
+              "columns": [
+                "Property",
+                "Symbol",
+                "Value"
+              ],
+              "rows": [
+                [
+                  "Overall depth",
+                  {
+                    "type": "equation",
+                    "equation_id": "C001-E002",
+                    "latex": "h",
+                    "display": true
+                  },
+                  "306.6 mm"
+                ],
+                [
+                  "Flange width",
+                  {
+                    "type": "equation",
+                    "equation_id": "C001-E003",
+                    "latex": "b",
+                    "display": true
+                  },
+                  "165.7 mm"
+                ],
+                [
+                  "Plastic section modulus",
+                  {
+                    "type": "equation",
+                    "equation_id": "C001-E004",
+                    "latex": "W_{pl,y}",
+                    "display": true
+                  },
+                  "720 cm³"
+                ],
+                [
+                  "Minor-axis second moment of area",
+                  {
+                    "type": "equation",
+                    "equation_id": "C001-E005",
+                    "latex": "I_{z}",
+                    "display": true
+                  },
+                  "896 cm⁴"
+                ],
+                [
+                  "Warping constant",
+                  {
+                    "type": "equation",
+                    "equation_id": "C001-E006",
+                    "latex": "I_{w}",
+                    "display": true
+                  },
+                  "0.195 dm⁶"
+                ],
+                [
+                  "Torsion constant",
+                  {
+                    "type": "equation",
+                    "equation_id": "C001-E007",
+                    "latex": "I_{T}",
+                    "display": true
+                  },
+                  "22.2 cm⁴"
+                ],
+                [
+                  "Flange thickness",
+                  {
+                    "type": "equation",
+                    "equation_id": "C001-E008",
+                    "latex": "t_{f}",
+                    "display": true
+                  },
+                  "11.8 mm"
+                ]
+              ]
+            },
+            {
+              "id": "C001-B026",
+              "type": "reference",
+              "text": "Reference: SCI P363."
+            },
+            {
+              "id": "C001-B027",
+              "type": "text",
+              "text": "For material properties,"
+            },
+            {
+              "id": "C001-B028",
+              "type": "equation",
+              "equation_id": "C001-E009",
+              "latex": "t_{f} = 11.8\\ \\text{mm} \\leq 16\\ \\text{mm}",
+              "display": true
+            },
+            {
+              "id": "C001-B029",
+              "type": "text",
+              "text": "therefore,"
+            },
+            {
+              "id": "C001-B030",
+              "type": "equation",
+              "equation_id": "C001-E010",
+              "latex": "f_{y} = 275\\ \\text{N/mm}^{2}",
+              "display": true
+            },
+            {
+              "id": "C001-B031",
+              "type": "reference",
+              "text": "Reference: 3-1-1/3.2.1 and NA.2.4; BS EN 10025-2."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "section_id": "2.2",
+          "title": "Design Value of Bending Moment",
+          "level": 2,
+          "role": "reference_solution",
+          "content": [
+            {
+              "id": "C001-B033",
+              "type": "equation",
+              "equation_id": "C001-E011",
+              "latex": "M_{Ed} = \\frac{F_{Ed}L}{4} = \\frac{55.0 \\times 7}{4} = 96.3\\ \\text{kNm}",
+              "display": true
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "section_id": "2.3",
+          "title": "Case 1 - Load suspended from bottom flange",
+          "level": 2,
+          "role": "reference_solution",
+          "content": [
+            {
+              "id": "C001-B035",
+              "type": "text",
+              "text": "For a beam with end restraints to the bottom flange only, under a normal (i.e. non-destabilizing) load, the effective length is taken as"
+            },
+            {
+              "id": "C001-B036",
+              "type": "equation",
+              "equation_id": "C001-E012",
+              "latex": "kL = L + 2h = 7000 + (2 \\times 306.6) = 7610\\ \\text{mm}",
+              "display": true
+            },
+            {
+              "id": "C001-B037",
+              "type": "reference",
+              "text": "Reference: SCI P360, Section 3.3."
+            },
+            {
+              "id": "C001-B038",
+              "type": "text",
+              "spans": [
+                {
+                  "type": "text",
+                  "text": "On the basis of this effective length, the elastic critical moment of the beam, with "
+                },
+                {
+                  "type": "equation",
+                  "equation_id": "C001-E013",
+                  "latex": "C_{1} = 1.35",
+                  "display": false
+                },
+                {
+                  "type": "text",
+                  "text": " for a central point load, may be calculated as"
+                }
+              ]
+            },
+            {
+              "id": "C001-B039",
+              "type": "equation",
+              "equation_id": "C001-E014",
+              "latex": "M_{cr} = \\frac{1.35\\pi}{7610}\\sqrt{(210000)\\left( 896 \\times 10^{4} \\right)(81000)\\left( 22.2 \\times 10^{4} \\right)\\left\\lbrack 1 + \\frac{\\pi^{2}(210000)\\left( 0.195 \\times 10^{12} \\right)}{7610^{2}(81000)\\left( 22.2 \\times 10^{4} \\right)} \\right\\rbrack} \\times 10^{- 6} = 121\\ \\text{kNm}",
+              "display": true
+            },
+            {
+              "id": "C001-B040",
+              "type": "reference",
+              "text": "Reference: SCI P360, Section 2.2.1, Equation (2.13)."
+            },
+            {
+              "id": "C001-B041",
+              "type": "text",
+              "text": "Hence, the non-dimensional slenderness is"
+            },
+            {
+              "id": "C001-B042",
+              "type": "equation",
+              "equation_id": "C001-E015",
+              "latex": "{\\bar{\\lambda}}_{LT} = \\sqrt{\\frac{W_{pl,y}f_{y}}{M_{cr}}} = \\sqrt{\\frac{720 \\times 10^{3} \\times 275}{121 \\times 10^{6}}} = 1.28",
+              "display": true
+            },
+            {
+              "id": "C001-B043",
+              "type": "text",
+              "text": "and"
+            },
+            {
+              "id": "C001-B044",
+              "type": "equation",
+              "equation_id": "C001-E016",
+              "latex": "\\frac{h}{b} = \\frac{306.6}{165.7} = 1.85",
+              "display": true
+            },
+            {
+              "id": "C001-B045",
+              "type": "text",
+              "spans": [
+                {
+                  "type": "text",
+                  "text": "For the case of rolled and equivalent welded sections, for I sections with "
+                },
+                {
+                  "type": "equation",
+                  "equation_id": "C001-E017",
+                  "latex": "h/b \\leq 2",
+                  "display": false
+                },
+                {
+                  "type": "text",
+                  "text": ", use buckling curve ‘b’"
+                }
+              ]
+            },
+            {
+              "id": "C001-B046",
+              "type": "equation",
+              "equation_id": "C001-E018",
+              "latex": "\\alpha_{LT} = 0.34",
+              "display": true
+            },
+            {
+              "id": "C001-B047",
+              "type": "text",
+              "text": "For rolled sections,"
+            },
+            {
+              "id": "C001-B048",
+              "type": "equation",
+              "equation_id": "C001-E019",
+              "latex": "\\beta = 0.75",
+              "display": true
+            },
+            {
+              "id": "C001-B049",
+              "type": "text",
+              "text": "and"
+            },
+            {
+              "id": "C001-B050",
+              "type": "equation",
+              "equation_id": "C001-E020",
+              "latex": "{\\bar{\\lambda}}_{LT,0} = 0.4",
+              "display": true
+            },
+            {
+              "id": "C001-B051",
+              "type": "reference",
+              "text": "Reference: NA.2.17."
+            },
+            {
+              "id": "C001-B052",
+              "type": "text",
+              "text": "Hence,"
+            },
+            {
+              "id": "C001-B053",
+              "type": "equation",
+              "equation_id": "C001-E021",
+              "latex": "\\Phi_{LT} = 0.5\\left\\lbrack 1 + \\alpha_{LT}\\left( {\\bar{\\lambda}}_{LT} - {\\bar{\\lambda}}_{LT,0} \\right) + \\beta{\\bar{\\lambda}}_{LT}^{2} \\right\\rbrack = 0.5\\left\\lbrack 1 + 0.34(1.28 - 0.4) + 0.75(1.28)^{2} \\right\\rbrack = 1.26",
+              "display": true
+            },
+            {
+              "id": "C001-B054",
+              "type": "text",
+              "text": "and"
+            },
+            {
+              "id": "C001-B055",
+              "type": "equation",
+              "equation_id": "C001-E022",
+              "latex": "\\chi_{LT} = \\frac{1}{\\Phi_{LT} + \\sqrt{\\Phi_{LT}^{2} - \\beta{\\bar{\\lambda}}_{LT}^{2}}} = \\frac{1}{1.26 + \\sqrt{{1.26}^{2} - 0.75(1.28)^{2}}} = 0.53",
+              "display": true
+            },
+            {
+              "id": "C001-B056",
+              "type": "reference",
+              "text": "Reference: 3-1-1/6.3.2.3."
+            },
+            {
+              "id": "C001-B057",
+              "type": "text",
+              "text": "The design buckling resistance moment is therefore given by"
+            },
+            {
+              "id": "C001-B058",
+              "type": "equation",
+              "equation_id": "C001-E023",
+              "latex": "M_{b,Rd} = \\frac{\\chi_{LT}W_{pl,y}f_{y}}{\\gamma_{M1}} = \\frac{0.53 \\times 720 \\times 10^{3} \\times 275}{1.0} \\times 10^{- 6} = 106\\ \\text{kNm}",
+              "display": true
+            },
+            {
+              "id": "C001-B059",
+              "type": "reference",
+              "text": "Reference: 3-1-1/6.3.2.1."
+            },
+            {
+              "id": "C001-B060",
+              "type": "text",
+              "text": "Since this is greater than"
+            },
+            {
+              "id": "C001-B061",
+              "type": "equation",
+              "equation_id": "C001-E024",
+              "latex": "M_{Ed} = 96.3\\ \\text{kNm}",
+              "display": true
+            },
+            {
+              "id": "C001-B062",
+              "type": "text",
+              "text": "the beam has sufficient resistance to lateral torsional buckling."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "section_id": "2.4",
+          "title": "Case 2 - Load applied to top flange",
+          "level": 2,
+          "role": "reference_solution",
+          "content": [
+            {
+              "id": "C001-B064",
+              "type": "text",
+              "text": "For this design situation, the load is destabilizing and thus the effective length is increased to"
+            },
+            {
+              "id": "C001-B065",
+              "type": "equation",
+              "equation_id": "C001-E025",
+              "latex": "kL = 1.2L + 2h = (1.2 \\times 7000) + (2 \\times 306.6) = 9010\\ \\text{mm}",
+              "display": true
+            },
+            {
+              "id": "C001-B066",
+              "type": "reference",
+              "text": "Reference: SCI P360, Section 3.3."
+            },
+            {
+              "id": "C001-B067",
+              "type": "text",
+              "spans": [
+                {
+                  "type": "text",
+                  "text": "On the basis of this effective length, the elastic critical moment of the beam, with "
+                },
+                {
+                  "type": "equation",
+                  "equation_id": "C001-E026",
+                  "latex": "C_{1} = 1.35",
+                  "display": false
+                },
+                {
+                  "type": "text",
+                  "text": " for a central point load, may be calculated as"
+                }
+              ]
+            },
+            {
+              "id": "C001-B068",
+              "type": "equation",
+              "equation_id": "C001-E027",
+              "latex": "M_{cr} = \\frac{1.35\\pi}{9010}\\sqrt{(210000)\\left( 896 \\times 10^{4} \\right)(81000)\\left( 22.2 \\times 10^{4} \\right)\\left\\lbrack 1 + \\frac{\\pi^{2}(210000)\\left( 0.195 \\times 10^{12} \\right)}{9010^{2}(81000)\\left( 22.2 \\times 10^{4} \\right)} \\right\\rbrack} \\times 10^{- 6} = 97.8\\ \\text{kNm}",
+              "display": true
+            },
+            {
+              "id": "C001-B069",
+              "type": "reference",
+              "text": "Reference: SCI P360, Section 2.2.1, Equation (2.13)."
+            },
+            {
+              "id": "C001-B070",
+              "type": "text",
+              "text": "Hence, the non-dimensional slenderness is"
+            },
+            {
+              "id": "C001-B071",
+              "type": "equation",
+              "equation_id": "C001-E028",
+              "latex": "{\\bar{\\lambda}}_{LT} = \\sqrt{\\frac{W_{pl,y}f_{y}}{M_{cr}}} = \\sqrt{\\frac{720 \\times 10^{3} \\times 275}{97.8 \\times 10^{6}}} = 1.42",
+              "display": true
+            },
+            {
+              "id": "C001-B072",
+              "type": "text",
+              "spans": [
+                {
+                  "type": "text",
+                  "text": "As for Case 1, use buckling curve ‘b’ ("
+                },
+                {
+                  "type": "equation",
+                  "equation_id": "C001-E029",
+                  "latex": "\\alpha_{LT} = 0.34",
+                  "display": false
+                },
+                {
+                  "type": "text",
+                  "text": "), with"
+                }
+              ]
+            },
+            {
+              "id": "C001-B073",
+              "type": "equation",
+              "equation_id": "C001-E030",
+              "latex": "\\beta = 0.75",
+              "display": true
+            },
+            {
+              "id": "C001-B074",
+              "type": "text",
+              "text": "and"
+            },
+            {
+              "id": "C001-B075",
+              "type": "equation",
+              "equation_id": "C001-E031",
+              "latex": "{\\bar{\\lambda}}_{LT,0} = 0.4",
+              "display": true
+            },
+            {
+              "id": "C001-B076",
+              "type": "reference",
+              "text": "Reference: NA.2.17."
+            },
+            {
+              "id": "C001-B077",
+              "type": "text",
+              "text": "Hence,"
+            },
+            {
+              "id": "C001-B078",
+              "type": "equation",
+              "equation_id": "C001-E032",
+              "latex": "\\Phi_{LT} = 0.5\\left\\lbrack 1 + \\alpha_{LT}\\left( {\\bar{\\lambda}}_{LT} - {\\bar{\\lambda}}_{LT,0} \\right) + \\beta{\\bar{\\lambda}}_{LT}^{2} \\right\\rbrack = 0.5\\left\\lbrack 1 + 0.34(1.42 - 0.4) + 0.75(1.42)^{2} \\right\\rbrack = 1.43",
+              "display": true
+            },
+            {
+              "id": "C001-B079",
+              "type": "text",
+              "text": "and"
+            },
+            {
+              "id": "C001-B080",
+              "type": "equation",
+              "equation_id": "C001-E033",
+              "latex": "\\chi_{LT} = \\frac{1}{\\Phi_{LT} + \\sqrt{\\Phi_{LT}^{2} - \\beta{\\bar{\\lambda}}_{LT}^{2}}} = \\frac{1}{1.43 + \\sqrt{{1.43}^{2} - 0.75(1.42)^{2}}} = 0.46",
+              "display": true
+            },
+            {
+              "id": "C001-B081",
+              "type": "reference",
+              "text": "Reference: 3-1-1/6.3.2.3."
+            },
+            {
+              "id": "C001-B082",
+              "type": "text",
+              "text": "The design buckling resistance moment is therefore given by"
+            },
+            {
+              "id": "C001-B083",
+              "type": "equation",
+              "equation_id": "C001-E034",
+              "latex": "M_{b,Rd} = \\frac{\\chi_{LT}W_{pl,y}f_{y}}{\\gamma_{M1}} = \\frac{0.46 \\times 720 \\times 10^{3} \\times 275}{1.0} \\times 10^{- 6} = 91.5\\ \\text{kNm}",
+              "display": true
+            },
+            {
+              "id": "C001-B084",
+              "type": "reference",
+              "text": "Reference: 3-1-1/6.3.2.1."
+            },
+            {
+              "id": "C001-B085",
+              "type": "text",
+              "text": "Due to the destabilizing nature of the load, the design buckling resistance moment has reduced from 106 kNm in Case 1 to 91.5 kNm in Case 2. As this value is lower than"
+            },
+            {
+              "id": "C001-B086",
+              "type": "equation",
+              "equation_id": "C001-E035",
+              "latex": "M_{Ed} = 96.3\\ \\text{kNm}",
+              "display": true
+            },
+            {
+              "id": "C001-B087",
+              "type": "text",
+              "text": "the section is now inadequate and a larger section must be used."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "editorial_notes": [],
+  "conversion": {
+    "schema_basis": "Project-specific section hierarchy; not an official MinerU serialization.",
+    "ordering": "Array order defines section and content order; IDs identify items, not positions.",
+    "math_format": "latex",
+    "math_archive": "assets/equations.omml.xml",
+    "provenance_file": "provenance.json",
+    "verification_scope": "Uploaded Word and prior complete JSON compared; original SCI PDF not rechecked.",
+    "engineering_calculations_recomputed": false
+  }
+}

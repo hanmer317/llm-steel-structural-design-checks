@@ -1,0 +1,285 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ACC model-response extraction (C001 prototype)",
+  "type": "object",
+  "required": [
+    "schema_name",
+    "schema_version",
+    "case_id",
+    "response_id",
+    "task_level",
+    "document_type",
+    "title_as_documented",
+    "source",
+    "run_metadata",
+    "content",
+    "shared_context",
+    "source_report_notes",
+    "references",
+    "conversion"
+  ],
+  "properties": {
+    "schema_name": {
+      "const": "acc.model_response"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^C[0-9]{3,}$"
+    },
+    "response_id": {
+      "type": "string"
+    },
+    "task_level": {
+      "enum": [
+        "generation",
+        "logic"
+      ]
+    },
+    "document_type": {
+      "const": "model_response"
+    },
+    "title_as_documented": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "filename",
+        "sha256",
+        "selection",
+        "provenance_file"
+      ]
+    },
+    "run_metadata": {
+      "type": "object"
+    },
+    "content": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/block"
+      }
+    },
+    "shared_context": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/section"
+      }
+    },
+    "source_report_notes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/text"
+      }
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "label",
+          "paragraphs"
+        ],
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "paragraphs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "conversion": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "inline_text": {
+      "type": "object",
+      "required": [
+        "type",
+        "text"
+      ],
+      "properties": {
+        "type": {
+          "const": "text"
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "text": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "type": {
+          "const": "text"
+        },
+        "text": {
+          "type": "string"
+        },
+        "spans": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/inline_text"
+              },
+              {
+                "$ref": "#/$defs/equation"
+              }
+            ]
+          }
+        }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "text"
+          ],
+          "not": {
+            "required": [
+              "spans"
+            ]
+          }
+        },
+        {
+          "required": [
+            "spans"
+          ],
+          "not": {
+            "required": [
+              "text"
+            ]
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "equation": {
+      "type": "object",
+      "required": [
+        "type",
+        "equation_id",
+        "latex",
+        "display"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "type": {
+          "const": "equation"
+        },
+        "equation_id": {
+          "type": "string"
+        },
+        "latex": {
+          "type": "string",
+          "minLength": 1
+        },
+        "display": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "table": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "columns",
+        "rows"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "type": {
+          "const": "table"
+        },
+        "columns": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "section": {
+      "type": "object",
+      "required": [
+        "type",
+        "section_id",
+        "title",
+        "level",
+        "content"
+      ],
+      "properties": {
+        "type": {
+          "const": "section"
+        },
+        "section_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "content": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/block"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "block": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/text"
+        },
+        {
+          "$ref": "#/$defs/equation"
+        },
+        {
+          "$ref": "#/$defs/table"
+        },
+        {
+          "$ref": "#/$defs/section"
+        }
+      ]
+    }
+  }
+}

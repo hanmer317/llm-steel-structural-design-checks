@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "acc.assessment_items",
+  "type": "object",
+  "properties": {
+    "schema_name": {
+      "const": "acc.assessment_items"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^C[0-9]{3,}$"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256",
+        "sheet",
+        "header_row"
+      ]
+    },
+    "field_map": {
+      "type": "object",
+      "required": [
+        "case_id",
+        "source_chunk_ids",
+        "related_raw_item_ids",
+        "item_id",
+        "case_sections",
+        "assessment_item",
+        "assessment_level",
+        "dimension",
+        "gold_answer"
+      ],
+      "properties": {
+        "case_id": {
+          "type": "string"
+        },
+        "source_chunk_ids": {
+          "type": "string"
+        },
+        "related_raw_item_ids": {
+          "type": "string"
+        },
+        "item_id": {
+          "type": "string"
+        },
+        "case_sections": {
+          "type": "string"
+        },
+        "assessment_item": {
+          "type": "string"
+        },
+        "assessment_level": {
+          "type": "string"
+        },
+        "dimension": {
+          "type": "string"
+        },
+        "gold_answer": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "case_id": {
+            "type": "string",
+            "pattern": "^C[0-9]{3,}$"
+          },
+          "source_chunk_ids": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "related_raw_item_ids": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "item_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "case_sections": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "assessment_item": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "assessment_level": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "dimension": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "gold_answer": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "_source_row": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "case_id",
+          "source_chunk_ids",
+          "related_raw_item_ids",
+          "item_id",
+          "case_sections",
+          "assessment_item",
+          "assessment_level",
+          "dimension",
+          "gold_answer",
+          "_source_row"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_name",
+    "schema_version",
+    "case_id",
+    "source",
+    "field_map",
+    "records"
+  ],
+  "additionalProperties": false
+}

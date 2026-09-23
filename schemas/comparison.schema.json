@@ -1,0 +1,269 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "acc.comparison_results",
+  "type": "object",
+  "properties": {
+    "schema_name": {
+      "const": "acc.comparison_results"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^C[0-9]{3,}$"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256",
+        "sheet",
+        "header_row"
+      ]
+    },
+    "field_map": {
+      "type": "object",
+      "required": [
+        "case_id",
+        "item_id",
+        "case_sections",
+        "assessment_level",
+        "dimension",
+        "assessment_item",
+        "gold_answer",
+        "llm_answer_evidence",
+        "score",
+        "accuracy_counted",
+        "marking_reason",
+        "engineering_impact",
+        "engineering_impact_reason",
+        "reviewer_note",
+        "evidence_flag"
+      ],
+      "properties": {
+        "case_id": {
+          "type": "string"
+        },
+        "item_id": {
+          "type": "string"
+        },
+        "case_sections": {
+          "type": "string"
+        },
+        "assessment_level": {
+          "type": "string"
+        },
+        "dimension": {
+          "type": "string"
+        },
+        "assessment_item": {
+          "type": "string"
+        },
+        "gold_answer": {
+          "type": "string"
+        },
+        "llm_answer_evidence": {
+          "type": "string"
+        },
+        "score": {
+          "type": "string"
+        },
+        "accuracy_counted": {
+          "type": "string"
+        },
+        "marking_reason": {
+          "type": "string"
+        },
+        "engineering_impact": {
+          "type": "string"
+        },
+        "engineering_impact_reason": {
+          "type": "string"
+        },
+        "reviewer_note": {
+          "type": "string"
+        },
+        "evidence_flag": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "case_id": {
+            "type": "string",
+            "pattern": "^C[0-9]{3,}$"
+          },
+          "item_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "case_sections": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "assessment_level": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "dimension": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "assessment_item": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "gold_answer": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "llm_answer_evidence": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "score": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "accuracy_counted": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "marking_reason": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "engineering_impact": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "engineering_impact_reason": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "reviewer_note": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "evidence_flag": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "_source_row": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "case_id",
+          "item_id",
+          "case_sections",
+          "assessment_level",
+          "dimension",
+          "assessment_item",
+          "gold_answer",
+          "llm_answer_evidence",
+          "score",
+          "accuracy_counted",
+          "marking_reason",
+          "engineering_impact",
+          "engineering_impact_reason",
+          "reviewer_note",
+          "evidence_flag",
+          "_source_row"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "comparison_version": {
+      "type": "string"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "response_id": {
+      "type": "string"
+    },
+    "task_level": {
+      "enum": [
+        "generation",
+        "logic"
+      ]
+    },
+    "association": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_name",
+    "schema_version",
+    "case_id",
+    "comparison_version",
+    "run_id",
+    "response_id",
+    "task_level",
+    "source",
+    "association",
+    "field_map",
+    "records"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,261 @@
+{
+  "source_file": "GPT 6 generation.docx",
+  "source_sha256": "914ff48b5b9e2999621f3f2da229010912de917600a62411adab1d7d88d023f9",
+  "locator_basis": "OOXML paths refer to the unmodified uploaded source DOCX. No page index or coordinate is inferred.",
+  "response_body_selection": {
+    "start_heading": "C001 Beam supported at its bottom flange",
+    "end_before_heading": "C002 Resistance of a notched unrestrained beam"
+  },
+  "items": {
+    "C001-G-B0052": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[53]"
+    },
+    "C001-G-S0053": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[54]"
+    },
+    "C001-G-B0054": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[55]"
+    },
+    "C001-G-B0055": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:tbl[1]"
+    },
+    "C001-G-B0057": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[57]"
+    },
+    "C001-G-S0058": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[58]"
+    },
+    "C001-G-B0059": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[59]"
+    },
+    "C001-G-E012": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[59]/m:oMathPara/m:oMath"
+    },
+    "C001-G-B0060": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[60]"
+    },
+    "C001-G-E013": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[60]/m:oMathPara/m:oMath"
+    },
+    "C001-G-B0061": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[61]"
+    },
+    "C001-G-E014": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[61]/m:oMathPara/m:oMath"
+    },
+    "C001-G-B0062": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[62]"
+    },
+    "C001-G-S0063": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[63]"
+    },
+    "C001-G-B0064": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[64]"
+    },
+    "C001-G-E015": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[64]/m:oMathPara/m:oMath"
+    },
+    "C001-G-B0065": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[65]"
+    },
+    "C001-G-S0066": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[66]"
+    },
+    "C001-G-B0067": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[67]"
+    },
+    "C001-G-B0068": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[68]"
+    },
+    "C001-G-E016": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[68]/m:oMathPara/m:oMath"
+    },
+    "C001-G-B0069": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[69]"
+    },
+    "C001-G-E017": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[69]/m:oMathPara/m:oMath"
+    },
+    "C001-G-B0070": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[70]"
+    },
+    "C001-G-B0071": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:tbl[2]"
+    },
+    "C001-G-B0073": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[72]"
+    },
+    "C001-G-E018": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[72]/m:oMathPara/m:oMath"
+    },
+    "C001-G-B0074": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[73]"
+    },
+    "C001-G-SH0030": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[31]"
+    },
+    "C001-G-B0031": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[32]"
+    },
+    "C001-G-B0032": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[33]"
+    },
+    "C001-G-SH0043": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[44]"
+    },
+    "C001-G-B0044": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[45]"
+    },
+    "C001-G-E007": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[45]/m:oMathPara/m:oMath"
+    },
+    "C001-G-B0045": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[46]"
+    },
+    "C001-G-B0046": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[47]"
+    },
+    "C001-G-E008": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[47]/m:oMathPara/m:oMath"
+    },
+    "C001-G-B0047": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[48]"
+    },
+    "C001-G-E009": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[48]/m:oMathPara/m:oMath"
+    },
+    "C001-G-B0048": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[49]"
+    },
+    "C001-G-E010": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[49]/m:oMathPara/m:oMath"
+    },
+    "C001-G-B0049": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[50]"
+    },
+    "C001-G-E011": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[50]/m:oMathPara/m:oMath"
+    },
+    "C001-G-B0050": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[51]"
+    },
+    "C001-G-B0033": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[34]"
+    },
+    "reference:[1]": [
+      {
+        "part": "word/document.xml",
+        "xpath": "/w:document/w:body/w:p[817]"
+      },
+      {
+        "part": "word/document.xml",
+        "xpath": "/w:document/w:body/w:p[818]"
+      },
+      {
+        "part": "word/document.xml",
+        "xpath": "/w:document/w:body/w:p[819]"
+      }
+    ],
+    "reference:[2]": [
+      {
+        "part": "word/document.xml",
+        "xpath": "/w:document/w:body/w:p[820]"
+      },
+      {
+        "part": "word/document.xml",
+        "xpath": "/w:document/w:body/w:p[821]"
+      },
+      {
+        "part": "word/document.xml",
+        "xpath": "/w:document/w:body/w:p[822]"
+      }
+    ],
+    "reference:[6]": [
+      {
+        "part": "word/document.xml",
+        "xpath": "/w:document/w:body/w:p[830]"
+      },
+      {
+        "part": "word/document.xml",
+        "xpath": "/w:document/w:body/w:p[831]"
+      },
+      {
+        "part": "word/document.xml",
+        "xpath": "/w:document/w:body/w:p[832]"
+      }
+    ],
+    "reference:[8]": [
+      {
+        "part": "word/document.xml",
+        "xpath": "/w:document/w:body/w:p[836]"
+      },
+      {
+        "part": "word/document.xml",
+        "xpath": "/w:document/w:body/w:p[837]"
+      },
+      {
+        "part": "word/document.xml",
+        "xpath": "/w:document/w:body/w:p[838]"
+      }
+    ],
+    "reference:[11]": [
+      {
+        "part": "word/document.xml",
+        "xpath": "/w:document/w:body/w:p[844]"
+      },
+      {
+        "part": "word/document.xml",
+        "xpath": "/w:document/w:body/w:p[845]"
+      }
+    ],
+    "title_as_documented": {
+      "part": "word/document.xml",
+      "xpath": "/w:document/w:body/w:p[52]"
+    }
+  }
+}

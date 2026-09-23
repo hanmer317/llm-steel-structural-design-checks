@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "C001",
+  "title": "Beam with end restraint to bottom flange only",
+  "path_base": "repository_root",
+  "documentation": {
+    "json": "cases/C001/documentation/documentation.json",
+    "markdown": "cases/C001/documentation/documentation.md",
+    "provenance": "cases/C001/documentation/provenance.json",
+    "assets": "cases/C001/documentation/assets",
+    "original": "originals/documentation/C001 Documentation_v5.docx",
+    "editorial_audit_in_processed_view": false
+  },
+  "tasks": [
+    {
+      "task_id": "C001-generation-v7",
+      "task_level": "generation",
+      "prompt_version": "v7",
+      "json": "cases/C001/tasks/generation/task.json",
+      "markdown": "cases/C001/tasks/generation/task.md",
+      "model_input": "cases/C001/tasks/generation/prompt.txt",
+      "source_sha256": "e0d4ce57570010796e54da476dabcb6603d850e52c7212d6a1c19ba14d307ab4"
+    },
+    {
+      "task_id": "C001-logic-v7",
+      "task_level": "logic",
+      "prompt_version": "v7",
+      "json": "cases/C001/tasks/logic/task.json",
+      "markdown": "cases/C001/tasks/logic/task.md",
+      "model_input": "cases/C001/tasks/logic/prompt.txt",
+      "source_sha256": "cdb956d572dabb069d0196a0611e5db80989abb61a517e82c128bc0a43457eba"
+    }
+  ],
+  "item_to_be_assessed": {
+    "json": "cases/C001/item-to-be-assessed/items.json",
+    "construction": "cases/C001/item-to-be-assessed/construction.json",
+    "original": "originals/item-to-be-assessed/C001_Assessment_List_Confirmed(1).xlsx",
+    "final_item_count": 36,
+    "generation_item_count": 35,
+    "logic_item_count": 1
+  },
+  "criteria": {
+    "snapshot_id": "v1",
+    "dimensions": "criteria/v1/dimensions.md",
+    "engineering_impact": "criteria/v1/engineering_impact.md",
+    "meaning": "Current supplied workbook snapshot; historical scoring version has not been independently established."
+  },
+  "runs": [
+    {
+      "run_id": "C001-gpt6-generation-001",
+      "response_id": "C001-gpt6-generation-001",
+      "task_level": "generation",
+      "task_id": "C001-generation-v7",
+      "json": "cases/C001/runs/gpt6_generation_001/response.json",
+      "markdown": "cases/C001/runs/gpt6_generation_001/response.md",
+      "original": "originals/response_reports/GPT 6 generation.docx",
+      "historical_prompt_match_verified": false,
+      "association_basis": "Owner-supplied case / mode / model labels; no raw API request record supplied."
+    },
+    {
+      "run_id": "C001-gpt6-logic-001",
+      "response_id": "C001-gpt6-logic-001",
+      "task_level": "logic",
+      "task_id": "C001-logic-v7",
+      "json": "cases/C001/runs/gpt6_logic_001/response.json",
+      "markdown": "cases/C001/runs/gpt6_logic_001/response.md",
+      "original": "originals/response_reports/GPT 6 logic.docx",
+      "historical_prompt_match_verified": false,
+      "association_basis": "Owner-supplied case / mode / model labels; no raw API request record supplied."
+    }
+  ],
+  "comparison_results": [
+    {
+      "comparison_id": "C001-gpt6-generation-001-comparison-v1",
+      "run_id": "C001-gpt6-generation-001",
+      "task_level": "generation",
+      "json": "cases/C001/comparison_results/gpt6_generation_001/comparison_v1.json",
+      "record_count": 35,
+      "original": "originals/comparison_results/GPT 6 comparison.xlsx",
+      "historical_run_link_verified": false
+    },
+    {
+      "comparison_id": "C001-gpt6-logic-001-comparison-v1",
+      "run_id": "C001-gpt6-logic-001",
+      "task_level": "logic",
+      "json": "cases/C001/comparison_results/gpt6_logic_001/comparison_v1.json",
+      "record_count": 1,
+      "original": "originals/comparison_results/GPT 6 comparison.xlsx",
+      "historical_run_link_verified": false
+    }
+  ]
+}
