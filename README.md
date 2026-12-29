@@ -12,7 +12,7 @@ The main study asks whether LLMs can check **109 specified steel designs** again
 | Folder | Contents |
 | --- | --- |
 | [cases](cases/) | 109 case descriptions, sources and classifications |
-| [judgement_library](judgement_library/) | Assessment principles, templates and archived judgement examples |
+| [judgement_library](judgement_library/) | Assessment principles, templates and the current judgement library |
 | [tasks_and_responses](tasks_and_responses/) | Available original Word files and text exports of prompts and responses |
 | [comparison_records](comparison_records/) | Current scores, archived evidence and readable example comparisons |
 | [design_selection](design_selection/) | 500 cases and 1,500 reference-versus-model selection records |
@@ -68,7 +68,7 @@ Use the task prompts to repeat the assessment. Case documents may contain refere
 
 ## Judgement library
 
-Apply the current [S2 scoring rules](judgement_library/S2.md). The archived library preserves historical labels and decisions and must be read with these rules. Positive outcomes receive a binary score of 0.
+Use the [current judgement library](judgement_library/judgement_library_current.md), which follows the final [S2 scoring rules](judgement_library/S2.md). The archived library remains available for traceability. Positive outcomes receive a binary score of 0.
 
 The library illustrates how a requirement, a model response and the assessment rules lead to a judgement. The five dimensions address different questions.
 
@@ -143,7 +143,7 @@ The lightest feasible section in Case F021 had a mass of 29.3 kg/m. The three se
 | Claude Opus 5.5 | 127 × 114 × 29 | 29.3 | 0.975 | Minimum-mass feasible |
 | Gemini 3.8 Flash | 127 × 114 × 27 | 26.9 | 1.011 | Infeasible |
 
-**Model labels.** The table follows the manuscript. The selection records retain `GPT 6 Astra` and `Claude Opus 5` in `original_model_label` for the rows reported as GPT-6.1 Sol Ultra and Claude Opus 5.5, respectively. Gemini 3.8 Flash has the same label in both sources. The aggregate counts agree with Table 8, but those counts alone cannot confirm the identity of the first two model versions.
+**Model labels.** The table follows the manuscript. The selection records retain `GPT 6 Astra` and `Claude Opus 5` in `original_model_label` for the rows reported as GPT-6.1 Sol Ultra and Claude Opus 5.5, respectively. Gemini 3.8 Flash has the same label in both sources. The displayed model names follow the manuscript; the original labels are retained for traceability.
 
 ## Scope and use
 

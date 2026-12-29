@@ -1,7 +1,12 @@
-# Assessment rules
+# Assessment rules and judgement library
 
-S2.md and its corresponding tables give the current scoring rules. S1.md describes model access. S3.md contains the final extraction and comparison templates. These templates reflect the current rules and should not be described as an exact transcript of every historical assessment run. S4.md gives the category and item-identification context.
+Start with the [current judgement library](judgement_library_current.md) or its [CSV version](judgement_library_current.csv). Both follow the final scoring rules in [S2](S2.md).
 
-`judgement_library_archived.md` retains the judgement examples as supplied in December 2026. Historical labels Improved and Unsafe correspond to Positive and Negative in the manuscript. Any old assignment of 1 to a Positive outcome is superseded by S2. A permitted alternative or conservative result alone does not establish Positive. The reference error and its correction must both be confirmed. A missing or materially incomplete required D5 check is Negative even if additional checks are performed.
+| Document | Contents |
+| --- | --- |
+| [S1](S1.md) and [Table S1](Table_S1.csv) | Model versions and access methods |
+| [S2](S2.md) and [illustrative examples](Table_S2.csv) | Scoring and engineering-impact principles |
+| [S3](S3.md) | Extraction and comparison templates reflecting the final assessment rules |
+| [S4](S4.md), [D1 categories](Table_S3.csv) and [D4 categories](Table_S4.csv) | Evaluation-item categories and identifiers |
 
-Use the tables alongside each S document. They were exported separately to preserve their full content.
+The [archived judgement library](judgement_library_archived.md) is retained for traceability. Its historical labels and scoring statements are superseded by the current version. The S3 templates summarise the assessment procedure and are not an exact transcript of every historical run.
