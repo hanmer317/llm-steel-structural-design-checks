@@ -1,0 +1,15 @@
+﻿Category,Definition,Example
+1. Structural modelling for analysis,"Representation of members, supports, connections and loads in the analysis.","Model the truss as pin-jointed, with a pin at one support and a roller at the other.
+(C055-G-006)"
+2. Internal forces in members,Distribution of internal forces and moments along a member and identification of critical sections.,"Recognise that the minor-axis bending moment diagram is nearly triangular.
+(C058-G-061)"
+3. Force transfer between components,How forces pass between components and are shared within a connection.,"Identify the two shear planes in the column web and determine the force carried by each.
+(C019-G-019)"
+4. Deformation,"How deflections, relative displacements, rotations and twists are determined.","Determine the interstorey drift from the difference in displacement between adjacent floors.
+(C057-G-020)"
+5. Stability and failure mechanisms,"How geometry, restraint and loading affect buckling or other modes of failure.","Explain why applying the load to the top flange reduces the buckling resistance of the beam.
+(C001-G-027)"
+6. Interpretation of results,What the calculated results establish about the performance or adequacy of the design.,"Distinguish the resistance demonstrated for the applied moment from the maximum resistance of the column base.
+(C105-G-024)"
+7. Design changes for improvement,"How a change in the design could improve its adequacy, economy or performance.","Explain how replacing an open channel with a rectangular hollow section could reduce twist.
+(C061-G-044)"

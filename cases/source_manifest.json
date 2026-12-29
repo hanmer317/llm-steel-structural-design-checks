@@ -1,0 +1,547 @@
+[
+  {
+    "case_id": "C001",
+    "source_file": "C001 Documentation.docx",
+    "sha256": "1f35445045a05499c7f28529b6320d5725d813ac1039e3a0783341d43ea535db"
+  },
+  {
+    "case_id": "C002",
+    "source_file": "C002_Documentation.docx",
+    "sha256": "d0f2f720dc0c15aab066c60a0d218f9546aa8e2fa3e937e63d034aefff9de271"
+  },
+  {
+    "case_id": "C003",
+    "source_file": "C003_Documentation.docx",
+    "sha256": "1ee3473dae9004308bab92102047c26949596907bc5cb49d03f7792bc0466332"
+  },
+  {
+    "case_id": "C005",
+    "source_file": "C005_Documentation.docx",
+    "sha256": "b14d776a590bd7b474784ccd15943f7aebdda268a1b3c54d7b0864b1eb4fd90f"
+  },
+  {
+    "case_id": "C006",
+    "source_file": "C006_Documentation.docx",
+    "sha256": "1d25cdf1041070aacf37e5795677c5d329aabb639e7d8a110ec8ce4062efaa3c"
+  },
+  {
+    "case_id": "C007",
+    "source_file": "C007_Documentation.docx",
+    "sha256": "5712d9d2eafd173c59aa177438dbc569132dd31e3d9d7f8697094c3aea7d12ea"
+  },
+  {
+    "case_id": "C008",
+    "source_file": "C008_Documentation.docx",
+    "sha256": "c614f2315acc4f3a4b8139edc074615d7360fe137cf58efd7a06515465abf38f"
+  },
+  {
+    "case_id": "C009",
+    "source_file": "C009_Documentation.docx",
+    "sha256": "3e2c73e682a9b061071f06f3d33ee07903bae25dbfd317307ea53ae97dacd283"
+  },
+  {
+    "case_id": "C011",
+    "source_file": "C011_Documentation.docx",
+    "sha256": "8230af1ab4610f628ffd0b39d3e352c2467b69543c2bd4d01b3470f1b4ed9b2b"
+  },
+  {
+    "case_id": "C012",
+    "source_file": "C012_Documentation.docx",
+    "sha256": "732be523576cc7cf1899e2018e9d3d68c0d7e76f826d6a9184a10ed4253c92a9"
+  },
+  {
+    "case_id": "C013",
+    "source_file": "C013 Documentation.docx",
+    "sha256": "8821bd45972c69f32aaf7fe898246202766e6325c54723fb61ad04cd0ec498cf"
+  },
+  {
+    "case_id": "C014",
+    "source_file": "C014 Documentation.docx",
+    "sha256": "eee0b54df4db669395ca8dc1a47b0553341b566d00e216dbf26535c926ef5200"
+  },
+  {
+    "case_id": "C015",
+    "source_file": "C015_Documentation.docx",
+    "sha256": "c9ebb09fcc136ca0e363df0f0d3032f355cffe4b9fb0380f1fb81ddee1dc40d9"
+  },
+  {
+    "case_id": "C016",
+    "source_file": "C016_Documentation.docx",
+    "sha256": "64492707cf6ed29193eda8dcd97a19e643f74bf0398936d706808876b08c5848"
+  },
+  {
+    "case_id": "C017",
+    "source_file": "C017 Documentation.docx",
+    "sha256": "a6fe1853d445d2538cd5fed8399c1164608f1997eff3a21946960618a8fdbd7b"
+  },
+  {
+    "case_id": "C019",
+    "source_file": "C019 Documentation.docx",
+    "sha256": "faef479d979c4c1cee7159bb66bca540f430c93c7f93bc7466917ac2438345c2"
+  },
+  {
+    "case_id": "C020",
+    "source_file": "C020 Documentation.docx",
+    "sha256": "e18cb4f8376118d0312fa72705df80a614739986a3674f82cbbb00bf9a22fd65"
+  },
+  {
+    "case_id": "C022",
+    "source_file": "C022 Documentation.docx",
+    "sha256": "aa1187f81ab78e142582736adb19a32a359645fec2abe4a2bf7d75826492bb23"
+  },
+  {
+    "case_id": "C024",
+    "source_file": "C024 Documentation.docx",
+    "sha256": "28704598434308fc947e1590e17f88129a39a9a11c927f0e8b4bcb9ee8aedffd"
+  },
+  {
+    "case_id": "C025",
+    "source_file": "C025 Documentation.docx",
+    "sha256": "db3842badb5ae1e0d0546bec294201e5bdb6fe1b1b4c53ec5ba6f4fc989b68e6"
+  },
+  {
+    "case_id": "C026",
+    "source_file": "C026 Documentation.docx",
+    "sha256": "021f9ccc7ee266986e3fe0ef87e55d5c2f7c2a59ce8cfd200b419dd805c86591"
+  },
+  {
+    "case_id": "C027",
+    "source_file": "C027_Documentation.docx",
+    "sha256": "6118039a770e11dfd27ad220403ef6cc84d6cfc7d20d087f1f26eb5906b2ea56"
+  },
+  {
+    "case_id": "C028",
+    "source_file": "C028 Documentation.docx",
+    "sha256": "98f27ceb5f7b0e46e650d847228f46c64999668795598d7737dcb71c5e749a5b"
+  },
+  {
+    "case_id": "C029",
+    "source_file": "C029 Documentation.docx",
+    "sha256": "3ba98d8ca4cc4449f3d099e5ac1dcdd581f2477bc672c91b32a37eddc69c2642"
+  },
+  {
+    "case_id": "C030",
+    "source_file": "C030 Documentation.docx",
+    "sha256": "0ce8ff2180b4fbb07f634321756aac3071788466f91748cb060bc01773de9244"
+  },
+  {
+    "case_id": "C031",
+    "source_file": "C031 Documentation.docx",
+    "sha256": "ca6e8c09c478475a2874c6ab9b39f44fbd954353ed06b905f83fc6fb417b3da1"
+  },
+  {
+    "case_id": "C032",
+    "source_file": "C032 Documentation.docx",
+    "sha256": "de7d8be826067e4095946f30bad4eba944876e82457c3166d3db7057ea063b94"
+  },
+  {
+    "case_id": "C033",
+    "source_file": "C033 Documentation.docx",
+    "sha256": "1a1ccc35dca94058b09a05f2e2ca05f9ae04a5d413d15ea37c389402d5301033"
+  },
+  {
+    "case_id": "C035",
+    "source_file": "C035_Documentation.docx",
+    "sha256": "b6171cbe3f541ee4314b52f28c731eed12ddf9a9b2b0e7b86f0959640e6393ad"
+  },
+  {
+    "case_id": "C038",
+    "source_file": "C038_Documentation.docx",
+    "sha256": "961a715551178f1a126c9044b731c6f1250a376fc1aa23f687de0b02c5488c41"
+  },
+  {
+    "case_id": "C039",
+    "source_file": "C039_Documentation.docx",
+    "sha256": "2f57b3ac722fc32b7ef41bfa844e7423926e3bc87834d9c5fe58a8c3bb4b424b"
+  },
+  {
+    "case_id": "C040",
+    "source_file": "C040_Documentation.docx",
+    "sha256": "2266aa97c6ee580cc1e0fcded74191f6aa6eca7a8dd1597d93a9628f4966751f"
+  },
+  {
+    "case_id": "C041",
+    "source_file": "C041_Documentation.docx",
+    "sha256": "d3da46551be94da2e4f3ccf5a4b33eb54d29edc91bfcf052e9cd8da791d01f8d"
+  },
+  {
+    "case_id": "C046",
+    "source_file": "C046_Documentation.docx",
+    "sha256": "50793603d71f8056a8680674d9a1b35b55ef14a24814cd0dab5bcd9bc2b1f93c"
+  },
+  {
+    "case_id": "C047",
+    "source_file": "C047 Documentation.docx",
+    "sha256": "24e7a66785ec39da120d1d8b3036e57cc11e886a674cea869188f309f2812e86"
+  },
+  {
+    "case_id": "C048",
+    "source_file": "C048_Documentation.docx",
+    "sha256": "65accb370167d746c004c83de7723a06fd09886554f33856cc9ce948506e2101"
+  },
+  {
+    "case_id": "C049",
+    "source_file": "C049_Documentation.docx",
+    "sha256": "49af888452d236cdcdcd631b17bca4d43543dc7d8c3aebaeb8cb5c5406d4ebc6"
+  },
+  {
+    "case_id": "C050",
+    "source_file": "C050 Documentation.docx",
+    "sha256": "2ed443277f85300937f44333aedc055577954c6a49d2dd326a57901e9e4fb975"
+  },
+  {
+    "case_id": "C051",
+    "source_file": "C051 Documentation.docx",
+    "sha256": "ccbe8cc2d970d3dec49f0b324510298b9a76a6bb6ea8a6e331b3e82c41bc5940"
+  },
+  {
+    "case_id": "C052",
+    "source_file": "C052_Documentation.docx",
+    "sha256": "c4606af6f2e4bcf3036b10f351426d9d520864be6735ec6fa0628e2540448424"
+  },
+  {
+    "case_id": "C054",
+    "source_file": "C054_Documentation.docx",
+    "sha256": "6e597e5715c9184e5b0c5a4a4a35dafc98f3d8ea54471c7a9589f508aa994d88"
+  },
+  {
+    "case_id": "C055",
+    "source_file": "C055_Documentation.docx",
+    "sha256": "188c2e18fbd8c54a688ac5aace482d2ee073bc804d0755c279a88773727162ce"
+  },
+  {
+    "case_id": "C057",
+    "source_file": "C057 Documentation.docx",
+    "sha256": "f1d6f64731b2808d7355340c4bbf05f8ed867090f140993b85e2b0ff69831291"
+  },
+  {
+    "case_id": "C058",
+    "source_file": "C058_Documentation.docx",
+    "sha256": "35d1b7d9859e4f7ea4b91e7d12c1835e3d91120fe0dd1f06217ba443983a902c"
+  },
+  {
+    "case_id": "C059",
+    "source_file": "C059 Documentation.docx",
+    "sha256": "70eb62cd81aa5b1a945c7d5d463af4b17471b7054d00ee8f5a84eeb5695c2032"
+  },
+  {
+    "case_id": "C061",
+    "source_file": "C061 Documentation.docx",
+    "sha256": "9883e7bd483f540e7c76af88a805a9ef9babf57fd63d914ff94ea63e65647603"
+  },
+  {
+    "case_id": "C062",
+    "source_file": "C062 Documentation.docx",
+    "sha256": "7e79aebdf098fe589d988204fb5c3b8b0191857e3371c49e9c41e413a804c311"
+  },
+  {
+    "case_id": "C063",
+    "source_file": "C063 Documentation.docx",
+    "sha256": "d252b9e49d5299cace3744109076bc01f9df29c5a2b5457bffe1483dd68315ca"
+  },
+  {
+    "case_id": "C064",
+    "source_file": "C064_Documentation.docx",
+    "sha256": "ebd9faef969ae3361d46724edb273bce5e43a8958fd379d557780c7e272da361"
+  },
+  {
+    "case_id": "C065",
+    "source_file": "C065 Documentation.docx",
+    "sha256": "82020a5ed1119227cf1a1493473f63b0bbfd0591232875fa9f7ab3ba3f8f5703"
+  },
+  {
+    "case_id": "C066",
+    "source_file": "C066_Documentation.docx",
+    "sha256": "8e5b611b969a8fff982a49bc9bfe4578f7edac32bf9a3bb9390306975a3ddb1f"
+  },
+  {
+    "case_id": "C075",
+    "source_file": "C075 Documentation.docx",
+    "sha256": "0d8429270c58dd1abf06010b700bf16c9c29e45d1d484ff2cc71f41d9252f632"
+  },
+  {
+    "case_id": "C076",
+    "source_file": "C076 Documentation.docx",
+    "sha256": "953842607081475c9102642384fd0d79977bfa5aac4376926a63a973e15620df"
+  },
+  {
+    "case_id": "C078",
+    "source_file": "C078 Documentation.docx",
+    "sha256": "376d076187d9c6d9d8dbe58e036a647c696423f1cd79f3bcc3ad7f85e2514bc8"
+  },
+  {
+    "case_id": "C079",
+    "source_file": "C079_Documentation.docx",
+    "sha256": "7e6fe90f86b5bd1fcb77b9ffbdd6ae0a8000798e7e7217382cab2d7476037e79"
+  },
+  {
+    "case_id": "C080",
+    "source_file": "C080_Documentation.docx",
+    "sha256": "045a3a3d495f5d0ca40651d92e395f77f432d324027b6f7d48c1491a8b470726"
+  },
+  {
+    "case_id": "C085",
+    "source_file": "C085 Documentation.docx",
+    "sha256": "46b38222c0510cd0421c434bfe52b23db73ee714892fca98d96fe3053b398915"
+  },
+  {
+    "case_id": "C086",
+    "source_file": "C086 Documentation.docx",
+    "sha256": "8edbbd5702206b1f6141f3beeeb3c58469566485464e1549c1c98f8fdbf70860"
+  },
+  {
+    "case_id": "C087",
+    "source_file": "C087_Documentation.docx",
+    "sha256": "dd8b843d21c9a59afb410bdf6c1d2240f785c62ea3fcc584b6b135fad437f1d5"
+  },
+  {
+    "case_id": "C088",
+    "source_file": "C088_Documentation.docx",
+    "sha256": "c7b57d8dae3f00b7ee5a64287e9c2e24fe9725ab4d8cf445b644b8428f211ce3"
+  },
+  {
+    "case_id": "C089",
+    "source_file": "C089_Documentation.docx",
+    "sha256": "deff64e080ff204a47bef5664a95fb589b2282aa3242ba8f67b667e5b862ea0c"
+  },
+  {
+    "case_id": "C090",
+    "source_file": "C090_Documentation.docx",
+    "sha256": "c8d50b064bc82c3b236aa96930642cb023aafaf979714acae83efbe4f72eea41"
+  },
+  {
+    "case_id": "C091",
+    "source_file": "C091 Documentation.docx",
+    "sha256": "604b1956cb6fb3b6bc758b29a2bbe6ad58dd27cc7774b4722aac9e08382a40cd"
+  },
+  {
+    "case_id": "C093",
+    "source_file": "C093_Documentation.docx",
+    "sha256": "2c244c8694eae2f2f94246038c379c189386d8d4c6b8b5fa6b826794ac0858d6"
+  },
+  {
+    "case_id": "C094",
+    "source_file": "C094_Documentation.docx",
+    "sha256": "90ba25e311f9396ae3a41754399db4ec5ba4e375e07fa2b59e9d60d946b52b96"
+  },
+  {
+    "case_id": "C095",
+    "source_file": "C095_Documentation.docx",
+    "sha256": "6c49694e9907066f0033776caaee7c63272f8344cf52c30e2a2367d5721213f7"
+  },
+  {
+    "case_id": "C096",
+    "source_file": "C096_Documentation.docx",
+    "sha256": "20ab596f8ce5626c21ce9722943cfd4799129d308eaf4dc98aed25e726805563"
+  },
+  {
+    "case_id": "C097",
+    "source_file": "C097_Documentation.docx",
+    "sha256": "44ad89a605bdb8536a9aeccabe5bfc47efe9996c627e6686f4dda7757028319b"
+  },
+  {
+    "case_id": "C101",
+    "source_file": "C101_Documentation.docx",
+    "sha256": "30286f77f51a86b7e50d70a15f8e7fe890d712b390a45c6ae8815f3770f3454c"
+  },
+  {
+    "case_id": "C102",
+    "source_file": "C102_Documentation.docx",
+    "sha256": "598640a4e7857da5490dafe82a78a5ac3ef566ba0e09870438426ebc65934082"
+  },
+  {
+    "case_id": "C103",
+    "source_file": "C103_Documentation.docx",
+    "sha256": "632942a5cd5447c5af5ca8f067fb622a18a46205cd243fb4d830fb88b7be227c"
+  },
+  {
+    "case_id": "C104",
+    "source_file": "C104_Documentation.docx",
+    "sha256": "d2265b4672d615d645b58e536676a571a48e72ff9db60f823c576f3eb501cafc"
+  },
+  {
+    "case_id": "C105",
+    "source_file": "C105_Documentation.docx",
+    "sha256": "cd4e5237f4a4caae0f89c12762a8c0f4ec70ac06d53ae821b1f8bf028dbe6542"
+  },
+  {
+    "case_id": "C106",
+    "source_file": "C106_Documentation.docx",
+    "sha256": "583e646187207061912fba6390ba778f064c84304334dc987a3e9b31af3f7088"
+  },
+  {
+    "case_id": "C107",
+    "source_file": "C107_Documentation.docx",
+    "sha256": "1ebea6f539b9b3e397828e08929bb480e4474a35abcf51b195e8168d1e5a7eda"
+  },
+  {
+    "case_id": "C108",
+    "source_file": "C108_Documentation.docx",
+    "sha256": "5285a11611799cd8c497ad4bd0044ffaf192079c940b353b86f49740ebeeaaa9"
+  },
+  {
+    "case_id": "C110",
+    "source_file": "C110_Documentation.docx",
+    "sha256": "259f7c5679ab7ea129610c95eaa0761cccfd3953ffb9dcbe0ab20d03da5c3eef"
+  },
+  {
+    "case_id": "C111",
+    "source_file": "C111_Documentation.docx",
+    "sha256": "c1e0262fd1912fcff74b2b0a4fcdf6d3ba8d5dd5670efc88338b792fbe63fab6"
+  },
+  {
+    "case_id": "C112",
+    "source_file": "C112_Documentation.docx",
+    "sha256": "2d765f737c67182e52d8ca330767a69f481318423eb11b891c62e3d9f9b35181"
+  },
+  {
+    "case_id": "C114",
+    "source_file": "C114_Documentation.docx",
+    "sha256": "b047cf5d2a2c2b093c20a69e861efcd2067a124c5c43f1099ec7e463f79d9697"
+  },
+  {
+    "case_id": "C115",
+    "source_file": "C115_Documentation.docx",
+    "sha256": "a00ecad1f75f45087988994b9d708e36799be7bb629c6e5ab174064ef3bd1066"
+  },
+  {
+    "case_id": "C116",
+    "source_file": "C116_Documentation.docx",
+    "sha256": "5697a6a29005545f168e66146f3f1607df0f7df1abf9ca7f341561e0d24bc659"
+  },
+  {
+    "case_id": "C117",
+    "source_file": "C117_Documentation.docx",
+    "sha256": "61cb9838ef3da4c437088e579ccb244d60f955d446a9c55fc8995f4b787c49a1"
+  },
+  {
+    "case_id": "C118",
+    "source_file": "C118_Documentation.docx",
+    "sha256": "fc3c6a4b46416230110b4a5ccdd1de187e39f9bd0a96686f6867b8838c250587"
+  },
+  {
+    "case_id": "C119",
+    "source_file": "C119_Documentation.docx",
+    "sha256": "f6adc6654c01721b8462dc0168dfebddae70b6ef89ed021d9cb0aa1895ca94d3"
+  },
+  {
+    "case_id": "C121",
+    "source_file": "C121_Documentation.docx",
+    "sha256": "57de986afe4deeb0b48361ef1435e40652b3c9175dda38f37d7d5d0a0963a452"
+  },
+  {
+    "case_id": "C122",
+    "source_file": "C122_Documentation.docx",
+    "sha256": "16c547043bb6fd6fd50198f92556340c870b216cdb9d6733010f2091d7dbef3b"
+  },
+  {
+    "case_id": "C123",
+    "source_file": "C123_Documentation.docx",
+    "sha256": "1b734677e9949c96b03a9d3303f646f301c189c521da54f7190c73d4ef2a390d"
+  },
+  {
+    "case_id": "C124",
+    "source_file": "C124_Documentation.docx",
+    "sha256": "17988d544fdb777ec1145b38f9a352ce65e933eed811cb5d3ac3cccf418b6d07"
+  },
+  {
+    "case_id": "BC1",
+    "source_file": "BC1.pdf",
+    "sha256": "714d6f517943f900d857775bca2ee9c1e3703a8ed5a898e675cabbc21b652a2a"
+  },
+  {
+    "case_id": "BC2",
+    "source_file": "BC2.pdf",
+    "sha256": "74fa018433ec9da559f33b6d9705aa1ce65b54d2bc3a74b1b30144b842ae3cbc"
+  },
+  {
+    "case_id": "BC3",
+    "source_file": "BC3.pdf",
+    "sha256": "72dadf2d3f8f2e1171af777347bdf67ef71bccdaaef7dab8755bd061b4f58ff7"
+  },
+  {
+    "case_id": "BC4",
+    "source_file": "BC4.pdf",
+    "sha256": "e1101f93e020bcc52d778c277c6179f58fb362472faf388dde44fdc19a570e5d"
+  },
+  {
+    "case_id": "BC5",
+    "source_file": "BC5.pdf",
+    "sha256": "87886e654f94d611245a06b8574358842f6b9607255f5c01496af1b92a3a7bb2"
+  },
+  {
+    "case_id": "BM1",
+    "source_file": "BM1.pdf",
+    "sha256": "7764c8dbb1bed9a62627b11926c6e64bbe03fb05414293265e6eb584323d9641"
+  },
+  {
+    "case_id": "BM2",
+    "source_file": "BM2.pdf",
+    "sha256": "f279a125adb430c33b12f17d8fbf3ec93244b4f8b4211a9209e4901d5a6d106a"
+  },
+  {
+    "case_id": "BM3",
+    "source_file": "BM3.pdf",
+    "sha256": "ec33172db8044f01ab2d53ec6bd123b5649f36ea6c8bd6bd46afaf29f7833ab3"
+  },
+  {
+    "case_id": "BM4",
+    "source_file": "BM4.pdf",
+    "sha256": "978d2285056ea0723c11ec13b0962c4b520c560e7168284f5fd10bf21ad97a92"
+  },
+  {
+    "case_id": "BM5",
+    "source_file": "BM5.pdf",
+    "sha256": "45d32426b77f102185b98c7cdd8f9b00f57a09a3e9f68929933b83b1ebd30963"
+  },
+  {
+    "case_id": "CN1",
+    "source_file": "CN1.pdf",
+    "sha256": "53f6b3ad7816f6e0437ee8149569d8cbadc9f5651348ece6b3c53c7b0dd15ab4"
+  },
+  {
+    "case_id": "CN2",
+    "source_file": "CN2.pdf",
+    "sha256": "b97a965d0ea04c67fb83c538ea640a2350640230c4dca852c6acb228e3fe2090"
+  },
+  {
+    "case_id": "CN3",
+    "source_file": "CN3.pdf",
+    "sha256": "d74db879b1de8269b08687a26351e596a504e518813fde6aa3fa1634e2bafd9a"
+  },
+  {
+    "case_id": "CN4",
+    "source_file": "CN4.pdf",
+    "sha256": "944f0b31cd59d2fbb380d752a83938bf50167225577e2aef647f379427c83d7a"
+  },
+  {
+    "case_id": "CN5",
+    "source_file": "CN5.pdf",
+    "sha256": "711e60caa2cd20bf46c2980062e53ec206e98ea8bdda8e787c82f43604d3f8c6"
+  },
+  {
+    "case_id": "CO1",
+    "source_file": "CO1.pdf",
+    "sha256": "67d016a680934bd7a285d0af20b08384a79c09ed3be8d324d8e3739cff95f273"
+  },
+  {
+    "case_id": "CO2",
+    "source_file": "CO2.pdf",
+    "sha256": "ff9af1e1fa30e56fcb9f2510b6bc364f0f6b234258f740b60e38aa64d0633765"
+  },
+  {
+    "case_id": "CO3",
+    "source_file": "CO3.pdf",
+    "sha256": "ddfeac0e4d4d7a26108e072a712888794cdede764fc3b3a6862381cc6f1b7d25"
+  },
+  {
+    "case_id": "CO4",
+    "source_file": "CO4.pdf",
+    "sha256": "bd5f6cb7b0cb5a0d780d98088f9ff76f90d59e68942e5c60fa62f0a79c66faad"
+  },
+  {
+    "case_id": "CO5",
+    "source_file": "CO5.pdf",
+    "sha256": "918530d08cffec314e346813bfad6086bb62df1dea3b393ce5bce90c66871ad1"
+  }
+]

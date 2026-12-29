@@ -1,0 +1,4 @@
+﻿model,n_cases,n_feasible,n_minimum_mass,feasibility_percent,minimum_mass_percent
+Claude Opus 5.5,500,423,408,84.6,81.6
+GPT-6.1 Sol Ultra,500,437,302,87.4,60.4
+Gemini 3.8 Flash,500,288,215,57.6,43.0

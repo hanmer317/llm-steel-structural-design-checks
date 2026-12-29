@@ -1,0 +1,8 @@
+﻿Dimension,Response scenario,Score,Impact
+D1,The calculation shows that the wrong buckling curve was used.,0,Negative
+D2,"The correct curve is used, but the required National Annex clause is omitted.",0,Negligible
+D3,"The wrong buckling curve is used, but the arithmetic in the resistance calculation is correct.",1,Correct
+D4,The response overlooks the destabilising effect of loading on the top flange.,0,Negative
+D5,The response gives calculations and conclusions for both loading positions. One calculation contains an arithmetic error.,1,Correct
+D5,"Both loading positions are checked, and an additional independent check outside the specified scope is performed.",0,Negligible
+D5,The response checks loading on the bottom flange and adds an unrelated check. It omits loading on the top flange.,0,Negative

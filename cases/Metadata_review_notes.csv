@@ -1,0 +1,61 @@
+case_id,note
+C003,Steel grade requires review of original inputs or equations.
+C055,Steel grade requires review of original inputs or equations.
+C057,Steel grade requires review of original inputs or equations.
+C075,Steel grade requires review of original inputs or equations.
+C076,Steel grade requires review of original inputs or equations.
+C078,Steel grade requires review of original inputs or equations.
+C079,Steel grade requires review of original inputs or equations.
+C101,Code parts require source review.
+C101,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C102,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C103,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C104,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C105,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C106,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C107,Code parts require source review.
+C107,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C108,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C110,Code parts require source review.
+C110,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C111,Code parts require source review.
+C111,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C112,Code parts require source review.
+C112,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C114,Code parts require source review.
+C114,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C115,Code parts require source review.
+C115,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C116,Code parts require source review.
+C116,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C117,Code parts require source review.
+C117,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C118,Code parts require source review.
+C118,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C119,Code parts require source review.
+C119,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C121,Code parts require source review.
+C121,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C122,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C123,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+C124,Outside the original 100-case metadata map; fields extracted from the case documentation. Limit state and temperature inferred from documented task content.
+BC1,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+BC2,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+BC3,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+BC4,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+BC5,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+BM1,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+BM2,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+BM3,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+BM4,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+BM5,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+CN1,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+CN2,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+CN3,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+CN4,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+CN5,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+CO1,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+CO2,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+CO3,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+CO4,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.
+CO5,New case problem statements were drafted with Claude assistance; software reference solutions are from the supplied Tekla Tedds reports. ULS/ambient classification follows the task; no separate fire or fatigue case is specified.

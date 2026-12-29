@@ -1,0 +1,7002 @@
+[
+  {
+    "id": "F001",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 3409.9,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 1.13,
+    "lz": 1.13,
+    "maxDimension": 238,
+    "restrained": false
+  },
+  {
+    "id": "F002",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 1041.8,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 2.8,
+    "lz": 2.8,
+    "maxDimension": 135.2,
+    "restrained": true
+  },
+  {
+    "id": "F003",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 2071.5,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 0.69,
+    "lz": 0.5,
+    "maxDimension": 168.7,
+    "restrained": false
+  },
+  {
+    "id": "F004",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 504.2,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 2.36,
+    "lz": 1.32,
+    "maxDimension": 126.7,
+    "restrained": true
+  },
+  {
+    "id": "F005",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 251,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 2.83,
+    "lz": 2.83,
+    "maxDimension": 315.5,
+    "restrained": false
+  },
+  {
+    "id": "F006",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 855,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 1,
+    "lz": 1,
+    "maxDimension": 344.9,
+    "restrained": true
+  },
+  {
+    "id": "F007",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 1682.8,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 1.79,
+    "lz": 2.25,
+    "maxDimension": 308.3,
+    "restrained": false
+  },
+  {
+    "id": "F008",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 2011.8,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 0.5,
+    "lz": 0.84,
+    "maxDimension": 336.2,
+    "restrained": true
+  },
+  {
+    "id": "F009",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 3357.5,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 1.22,
+    "lz": 1.22,
+    "maxDimension": 422.5,
+    "restrained": false
+  },
+  {
+    "id": "F010",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 326.6,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 2.26,
+    "lz": 0.5,
+    "maxDimension": 443,
+    "restrained": false
+  },
+  {
+    "id": "F011",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 6688.2,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 0.6,
+    "lz": 0.99,
+    "maxDimension": 579.7,
+    "restrained": true
+  },
+  {
+    "id": "F012",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 3486.7,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 0.58,
+    "lz": 0.58,
+    "maxDimension": 627.2,
+    "restrained": false
+  },
+  {
+    "id": "F013",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 1060.5,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 2.43,
+    "lz": 2.96,
+    "maxDimension": 708.7,
+    "restrained": false
+  },
+  {
+    "id": "F014",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 5182.8,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 1.36,
+    "lz": 2.27,
+    "maxDimension": 794.5,
+    "restrained": true
+  },
+  {
+    "id": "F015",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 2254.9,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 1.87,
+    "lz": 1.87,
+    "maxDimension": 979.8,
+    "restrained": false
+  },
+  {
+    "id": "F016",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 5015.4,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 1.2,
+    "lz": 1.2,
+    "maxDimension": 882.2,
+    "restrained": true
+  },
+  {
+    "id": "F017",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 660.7,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 2.14,
+    "lz": 1.26,
+    "maxDimension": 920.3,
+    "restrained": false
+  },
+  {
+    "id": "F018",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 367.8,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 0.58,
+    "lz": 0.5,
+    "maxDimension": 830.6,
+    "restrained": true
+  },
+  {
+    "id": "F019",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 217.6,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 13.41,
+    "lz": 13.41,
+    "maxDimension": 215.2,
+    "restrained": false
+  },
+  {
+    "id": "F020",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 132.4,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 10.54,
+    "lz": 10.54,
+    "maxDimension": 221.4,
+    "restrained": true
+  },
+  {
+    "id": "F021",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 81.1,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 14.96,
+    "lz": 2.54,
+    "maxDimension": 173.4,
+    "restrained": false
+  },
+  {
+    "id": "F022",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 117.8,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 14.3,
+    "lz": 8.45,
+    "maxDimension": 245.8,
+    "restrained": true
+  },
+  {
+    "id": "F023",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 118,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 11.95,
+    "lz": 11.95,
+    "maxDimension": 318.8,
+    "restrained": false
+  },
+  {
+    "id": "F024",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 110.6,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 12.59,
+    "lz": 7.36,
+    "maxDimension": 311.5,
+    "restrained": false
+  },
+  {
+    "id": "F025",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 840.5,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 11.86,
+    "lz": 10.04,
+    "maxDimension": 289.1,
+    "restrained": true
+  },
+  {
+    "id": "F026",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 714.6,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 13.82,
+    "lz": 13.82,
+    "maxDimension": 424.3,
+    "restrained": false
+  },
+  {
+    "id": "F027",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 717.5,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 14.02,
+    "lz": 14.02,
+    "maxDimension": 464.6,
+    "restrained": true
+  },
+  {
+    "id": "F028",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 5187.8,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 11.11,
+    "lz": 2.1,
+    "maxDimension": 515.7,
+    "restrained": false
+  },
+  {
+    "id": "F029",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 3054.5,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 10.2,
+    "lz": 14.46,
+    "maxDimension": 593.9,
+    "restrained": true
+  },
+  {
+    "id": "F030",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 2814.2,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 13.12,
+    "lz": 13.12,
+    "maxDimension": 752.9,
+    "restrained": false
+  },
+  {
+    "id": "F031",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 5307.3,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 13.16,
+    "lz": 13.16,
+    "maxDimension": 759.1,
+    "restrained": true
+  },
+  {
+    "id": "F032",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 116.5,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 10.53,
+    "lz": 8.79,
+    "maxDimension": 654.5,
+    "restrained": false
+  },
+  {
+    "id": "F033",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 239.4,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 8.9,
+    "lz": 10.93,
+    "maxDimension": 739,
+    "restrained": true
+  },
+  {
+    "id": "F034",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 2014.5,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 10.3,
+    "lz": 10.3,
+    "maxDimension": 933.5,
+    "restrained": false
+  },
+  {
+    "id": "F035",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 532.7,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 12.64,
+    "lz": 12.64,
+    "maxDimension": 865.8,
+    "restrained": true
+  },
+  {
+    "id": "F036",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 109.9,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 5.14,
+    "lz": 12.01,
+    "maxDimension": 826.2,
+    "restrained": false
+  },
+  {
+    "id": "F037",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 3998.6,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 12.46,
+    "lz": 5.67,
+    "maxDimension": 966.5,
+    "restrained": true
+  },
+  {
+    "id": "F038",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 1027.8,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 3.55,
+    "lz": 3.55,
+    "maxDimension": 240.1,
+    "restrained": false
+  },
+  {
+    "id": "F039",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 218,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 3.22,
+    "lz": 3.22,
+    "maxDimension": 237.5,
+    "restrained": true
+  },
+  {
+    "id": "F040",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 661.9,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 0.99,
+    "lz": 5.44,
+    "maxDimension": 237.7,
+    "restrained": false
+  },
+  {
+    "id": "F041",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 340.6,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 2.68,
+    "lz": 4.65,
+    "maxDimension": 130.6,
+    "restrained": true
+  },
+  {
+    "id": "F042",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 674.3,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 5.03,
+    "lz": 5.03,
+    "maxDimension": 396.9,
+    "restrained": false
+  },
+  {
+    "id": "F043",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 500.9,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 5.57,
+    "lz": 4.31,
+    "maxDimension": 367.5,
+    "restrained": false
+  },
+  {
+    "id": "F044",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 91.8,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 5.56,
+    "lz": 2.56,
+    "maxDimension": 251.1,
+    "restrained": true
+  },
+  {
+    "id": "F045",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 249.5,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 5.78,
+    "lz": 5.78,
+    "maxDimension": 464.3,
+    "restrained": false
+  },
+  {
+    "id": "F046",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 918.3,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 4.71,
+    "lz": 4.71,
+    "maxDimension": 549.2,
+    "restrained": true
+  },
+  {
+    "id": "F047",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 175.4,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 4.92,
+    "lz": 5.94,
+    "maxDimension": 420.1,
+    "restrained": false
+  },
+  {
+    "id": "F048",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 152.3,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 1.35,
+    "lz": 5.17,
+    "maxDimension": 428.5,
+    "restrained": true
+  },
+  {
+    "id": "F049",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 4988.5,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 4.97,
+    "lz": 4.97,
+    "maxDimension": 701.7,
+    "restrained": false
+  },
+  {
+    "id": "F050",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 5577.6,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 4.13,
+    "lz": 4.13,
+    "maxDimension": 607.4,
+    "restrained": true
+  },
+  {
+    "id": "F051",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 194.1,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 4.81,
+    "lz": 1.73,
+    "maxDimension": 648.9,
+    "restrained": false
+  },
+  {
+    "id": "F052",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 2708.3,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 3.07,
+    "lz": 1.29,
+    "maxDimension": 630.8,
+    "restrained": true
+  },
+  {
+    "id": "F053",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 502.7,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 3.34,
+    "lz": 3.34,
+    "maxDimension": 908.2,
+    "restrained": false
+  },
+  {
+    "id": "F054",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 8606.8,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 5.01,
+    "lz": 5.01,
+    "maxDimension": 822.2,
+    "restrained": true
+  },
+  {
+    "id": "F055",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 205,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 4.67,
+    "lz": 0.66,
+    "maxDimension": 950.7,
+    "restrained": false
+  },
+  {
+    "id": "F056",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 335.5,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 2.55,
+    "lz": 5.09,
+    "maxDimension": 856.4,
+    "restrained": false
+  },
+  {
+    "id": "F057",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 148.4,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 2.99,
+    "lz": 5.07,
+    "maxDimension": 926.8,
+    "restrained": true
+  },
+  {
+    "id": "F058",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 390.5,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 7.35,
+    "lz": 7.35,
+    "maxDimension": 208.2,
+    "restrained": false
+  },
+  {
+    "id": "F059",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 186.3,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 7.56,
+    "lz": 7.56,
+    "maxDimension": 239.3,
+    "restrained": true
+  },
+  {
+    "id": "F060",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 544,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 8.06,
+    "lz": 6.02,
+    "maxDimension": 209.8,
+    "restrained": false
+  },
+  {
+    "id": "F061",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 2052.9,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 7.1,
+    "lz": 2.44,
+    "maxDimension": 244.8,
+    "restrained": true
+  },
+  {
+    "id": "F062",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 1116.1,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 8.95,
+    "lz": 8.95,
+    "maxDimension": 303.1,
+    "restrained": false
+  },
+  {
+    "id": "F063",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 1611.9,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 8.3,
+    "lz": 1.64,
+    "maxDimension": 388.6,
+    "restrained": false
+  },
+  {
+    "id": "F064",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 935.3,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 6.74,
+    "lz": 5.99,
+    "maxDimension": 391.2,
+    "restrained": true
+  },
+  {
+    "id": "F065",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 276.3,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 6.05,
+    "lz": 6.05,
+    "maxDimension": 440.9,
+    "restrained": false
+  },
+  {
+    "id": "F066",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 8221.5,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 7,
+    "lz": 7,
+    "maxDimension": 522.2,
+    "restrained": true
+  },
+  {
+    "id": "F067",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 4193.1,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 7.02,
+    "lz": 4.78,
+    "maxDimension": 473.4,
+    "restrained": false
+  },
+  {
+    "id": "F068",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 346.4,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 9.71,
+    "lz": 3.77,
+    "maxDimension": 454.7,
+    "restrained": true
+  },
+  {
+    "id": "F069",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 1755.8,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 7.22,
+    "lz": 7.22,
+    "maxDimension": 788,
+    "restrained": false
+  },
+  {
+    "id": "F070",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 1771.8,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 9.83,
+    "lz": 9.83,
+    "maxDimension": 621.4,
+    "restrained": true
+  },
+  {
+    "id": "F071",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 5380.4,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 8.04,
+    "lz": 1.78,
+    "maxDimension": 654.7,
+    "restrained": false
+  },
+  {
+    "id": "F072",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 5263,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 7.86,
+    "lz": 3.92,
+    "maxDimension": 632.5,
+    "restrained": true
+  },
+  {
+    "id": "F073",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 1738.3,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 7.33,
+    "lz": 7.33,
+    "maxDimension": 998.5,
+    "restrained": false
+  },
+  {
+    "id": "F074",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 1025.1,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 7.77,
+    "lz": 6.55,
+    "maxDimension": 805.1,
+    "restrained": false
+  },
+  {
+    "id": "F075",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 100.9,
+      "my": 0,
+      "mz": 0
+    },
+    "ly": 7.72,
+    "lz": 1.99,
+    "maxDimension": 854.2,
+    "restrained": true
+  },
+  {
+    "id": "F076",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 23.7,
+      "mz": 0
+    },
+    "ly": 2.06,
+    "lz": 2.06,
+    "maxDimension": 239.9,
+    "restrained": false
+  },
+  {
+    "id": "F077",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 10.8,
+      "mz": 0
+    },
+    "ly": 1.46,
+    "lz": 1.46,
+    "maxDimension": 107.1,
+    "restrained": true
+  },
+  {
+    "id": "F078",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 0,
+      "my": 264.4,
+      "mz": 0
+    },
+    "ly": 0.88,
+    "lz": 2.24,
+    "maxDimension": 234.5,
+    "restrained": false
+  },
+  {
+    "id": "F079",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 11.4,
+      "mz": 0
+    },
+    "ly": 1.59,
+    "lz": 0.71,
+    "maxDimension": 106.7,
+    "restrained": true
+  },
+  {
+    "id": "F080",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 0,
+      "my": 11.6,
+      "mz": 0
+    },
+    "ly": 2.09,
+    "lz": 2.09,
+    "maxDimension": 308.7,
+    "restrained": false
+  },
+  {
+    "id": "F081",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 44.7,
+      "mz": 0
+    },
+    "ly": 1.9,
+    "lz": 1.9,
+    "maxDimension": 319,
+    "restrained": true
+  },
+  {
+    "id": "F082",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 0,
+      "my": 203.3,
+      "mz": 0
+    },
+    "ly": 1.11,
+    "lz": 2.6,
+    "maxDimension": 384.7,
+    "restrained": false
+  },
+  {
+    "id": "F083",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 61.8,
+      "mz": 0
+    },
+    "ly": 2.95,
+    "lz": 2.01,
+    "maxDimension": 296.8,
+    "restrained": true
+  },
+  {
+    "id": "F084",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 0,
+      "my": 206.8,
+      "mz": 0
+    },
+    "ly": 1.32,
+    "lz": 1.32,
+    "maxDimension": 455.4,
+    "restrained": false
+  },
+  {
+    "id": "F085",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 0,
+      "my": 715.9,
+      "mz": 0
+    },
+    "ly": 2.42,
+    "lz": 1.3,
+    "maxDimension": 536,
+    "restrained": false
+  },
+  {
+    "id": "F086",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 12.4,
+      "mz": 0
+    },
+    "ly": 1.34,
+    "lz": 0.77,
+    "maxDimension": 547.5,
+    "restrained": true
+  },
+  {
+    "id": "F087",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 18,
+      "mz": 0
+    },
+    "ly": 1.82,
+    "lz": 1.82,
+    "maxDimension": 727,
+    "restrained": false
+  },
+  {
+    "id": "F088",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 0,
+      "my": 252.4,
+      "mz": 0
+    },
+    "ly": 1.25,
+    "lz": 1.25,
+    "maxDimension": 633.2,
+    "restrained": true
+  },
+  {
+    "id": "F089",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 0,
+      "my": 384.4,
+      "mz": 0
+    },
+    "ly": 2.01,
+    "lz": 2.56,
+    "maxDimension": 632.5,
+    "restrained": false
+  },
+  {
+    "id": "F090",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 46.2,
+      "mz": 0
+    },
+    "ly": 0.5,
+    "lz": 0.66,
+    "maxDimension": 734.3,
+    "restrained": true
+  },
+  {
+    "id": "F091",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 0,
+      "my": 606.4,
+      "mz": 0
+    },
+    "ly": 1.39,
+    "lz": 1.39,
+    "maxDimension": 860,
+    "restrained": false
+  },
+  {
+    "id": "F092",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 0,
+      "my": 610,
+      "mz": 0
+    },
+    "ly": 1,
+    "lz": 1.86,
+    "maxDimension": 876.2,
+    "restrained": false
+  },
+  {
+    "id": "F093",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 0,
+      "my": 1250,
+      "mz": 0
+    },
+    "ly": 2.05,
+    "lz": 2.98,
+    "maxDimension": 868.2,
+    "restrained": true
+  },
+  {
+    "id": "F094",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 14.2,
+      "mz": 0
+    },
+    "ly": 14.97,
+    "lz": 14.97,
+    "maxDimension": 159.2,
+    "restrained": false
+  },
+  {
+    "id": "F095",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 0,
+      "my": 13,
+      "mz": 0
+    },
+    "ly": 14.32,
+    "lz": 14.32,
+    "maxDimension": 187.3,
+    "restrained": true
+  },
+  {
+    "id": "F096",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 0,
+      "my": 178.1,
+      "mz": 0
+    },
+    "ly": 13.57,
+    "lz": 5.69,
+    "maxDimension": 224.8,
+    "restrained": false
+  },
+  {
+    "id": "F097",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 0,
+      "my": 118.7,
+      "mz": 0
+    },
+    "ly": 12.01,
+    "lz": 7.7,
+    "maxDimension": 238.9,
+    "restrained": true
+  },
+  {
+    "id": "F098",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 0,
+      "my": 84.7,
+      "mz": 0
+    },
+    "ly": 10.9,
+    "lz": 10.9,
+    "maxDimension": 318.7,
+    "restrained": false
+  },
+  {
+    "id": "F099",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 11.7,
+      "mz": 0
+    },
+    "ly": 11.31,
+    "lz": 11.31,
+    "maxDimension": 305.8,
+    "restrained": true
+  },
+  {
+    "id": "F100",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 0,
+      "my": 880.3,
+      "mz": 0
+    },
+    "ly": 7.98,
+    "lz": 13.09,
+    "maxDimension": 386.8,
+    "restrained": false
+  },
+  {
+    "id": "F101",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 61.5,
+      "mz": 0
+    },
+    "ly": 7.46,
+    "lz": 11.55,
+    "maxDimension": 291.7,
+    "restrained": true
+  },
+  {
+    "id": "F102",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 0,
+      "my": 1098.1,
+      "mz": 0
+    },
+    "ly": 13.14,
+    "lz": 13.14,
+    "maxDimension": 452.9,
+    "restrained": false
+  },
+  {
+    "id": "F103",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 0,
+      "my": 816.5,
+      "mz": 0
+    },
+    "ly": 10.68,
+    "lz": 10.68,
+    "maxDimension": 413.5,
+    "restrained": true
+  },
+  {
+    "id": "F104",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 0,
+      "my": 751.2,
+      "mz": 0
+    },
+    "ly": 3.99,
+    "lz": 10.15,
+    "maxDimension": 554.2,
+    "restrained": false
+  },
+  {
+    "id": "F105",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 83.7,
+      "mz": 0
+    },
+    "ly": 6.99,
+    "lz": 14.96,
+    "maxDimension": 413.4,
+    "restrained": true
+  },
+  {
+    "id": "F106",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 0,
+      "my": 838.6,
+      "mz": 0
+    },
+    "ly": 13.59,
+    "lz": 13.59,
+    "maxDimension": 754.9,
+    "restrained": false
+  },
+  {
+    "id": "F107",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 0,
+      "my": 914.3,
+      "mz": 0
+    },
+    "ly": 11.83,
+    "lz": 11.83,
+    "maxDimension": 685.6,
+    "restrained": true
+  },
+  {
+    "id": "F108",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 0,
+      "my": 133.8,
+      "mz": 0
+    },
+    "ly": 2.44,
+    "lz": 11.15,
+    "maxDimension": 657.7,
+    "restrained": false
+  },
+  {
+    "id": "F109",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 44.6,
+      "mz": 0
+    },
+    "ly": 7.44,
+    "lz": 11.87,
+    "maxDimension": 671.4,
+    "restrained": true
+  },
+  {
+    "id": "F110",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 19.5,
+      "mz": 0
+    },
+    "ly": 14.21,
+    "lz": 14.21,
+    "maxDimension": 906.4,
+    "restrained": false
+  },
+  {
+    "id": "F111",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 0,
+      "my": 1295.3,
+      "mz": 0
+    },
+    "ly": 14.38,
+    "lz": 2.71,
+    "maxDimension": 983.5,
+    "restrained": false
+  },
+  {
+    "id": "F112",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 164.5,
+      "mz": 0
+    },
+    "ly": 14.06,
+    "lz": 8.75,
+    "maxDimension": 855.5,
+    "restrained": true
+  },
+  {
+    "id": "F113",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 46.9,
+      "mz": 0
+    },
+    "ly": 3.88,
+    "lz": 3.88,
+    "maxDimension": 203.6,
+    "restrained": false
+  },
+  {
+    "id": "F114",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 62.9,
+      "mz": 0
+    },
+    "ly": 5.8,
+    "lz": 5.8,
+    "maxDimension": 188.5,
+    "restrained": true
+  },
+  {
+    "id": "F115",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 0,
+      "my": 193.6,
+      "mz": 0
+    },
+    "ly": 3.08,
+    "lz": 4.94,
+    "maxDimension": 207.5,
+    "restrained": false
+  },
+  {
+    "id": "F116",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 12.4,
+      "mz": 0
+    },
+    "ly": 2.05,
+    "lz": 3.32,
+    "maxDimension": 131.1,
+    "restrained": true
+  },
+  {
+    "id": "F117",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 0,
+      "my": 163.8,
+      "mz": 0
+    },
+    "ly": 3.8,
+    "lz": 3.8,
+    "maxDimension": 256,
+    "restrained": false
+  },
+  {
+    "id": "F118",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 11.5,
+      "mz": 0
+    },
+    "ly": 5.3,
+    "lz": 5.3,
+    "maxDimension": 386.8,
+    "restrained": true
+  },
+  {
+    "id": "F119",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 0,
+      "my": 117.1,
+      "mz": 0
+    },
+    "ly": 3.02,
+    "lz": 2.71,
+    "maxDimension": 294.7,
+    "restrained": false
+  },
+  {
+    "id": "F120",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 156.5,
+      "mz": 0
+    },
+    "ly": 5.81,
+    "lz": 4.4,
+    "maxDimension": 368.2,
+    "restrained": true
+  },
+  {
+    "id": "F121",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 0,
+      "my": 300.4,
+      "mz": 0
+    },
+    "ly": 3.29,
+    "lz": 3.29,
+    "maxDimension": 533.9,
+    "restrained": false
+  },
+  {
+    "id": "F122",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 0,
+      "my": 671.5,
+      "mz": 0
+    },
+    "ly": 1.8,
+    "lz": 5.76,
+    "maxDimension": 492.1,
+    "restrained": false
+  },
+  {
+    "id": "F123",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 27.2,
+      "mz": 0
+    },
+    "ly": 5.06,
+    "lz": 0.68,
+    "maxDimension": 401.7,
+    "restrained": true
+  },
+  {
+    "id": "F124",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 38.8,
+      "mz": 0
+    },
+    "ly": 5.33,
+    "lz": 5.33,
+    "maxDimension": 672.2,
+    "restrained": false
+  },
+  {
+    "id": "F125",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 104.3,
+      "mz": 0
+    },
+    "ly": 3.28,
+    "lz": 3.28,
+    "maxDimension": 651.4,
+    "restrained": true
+  },
+  {
+    "id": "F126",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 10.5,
+      "mz": 0
+    },
+    "ly": 0.74,
+    "lz": 4.26,
+    "maxDimension": 746.2,
+    "restrained": false
+  },
+  {
+    "id": "F127",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 11.7,
+      "mz": 0
+    },
+    "ly": 3.02,
+    "lz": 0.83,
+    "maxDimension": 799.9,
+    "restrained": true
+  },
+  {
+    "id": "F128",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 0,
+      "my": 14.6,
+      "mz": 0
+    },
+    "ly": 3.84,
+    "lz": 3.84,
+    "maxDimension": 992.9,
+    "restrained": false
+  },
+  {
+    "id": "F129",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 0,
+      "my": 1338.4,
+      "mz": 0
+    },
+    "ly": 5.96,
+    "lz": 5.96,
+    "maxDimension": 936.2,
+    "restrained": true
+  },
+  {
+    "id": "F130",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 75.2,
+      "mz": 0
+    },
+    "ly": 2.97,
+    "lz": 5.33,
+    "maxDimension": 915.3,
+    "restrained": false
+  },
+  {
+    "id": "F131",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 172.7,
+      "mz": 0
+    },
+    "ly": 4.58,
+    "lz": 1.08,
+    "maxDimension": 891,
+    "restrained": true
+  },
+  {
+    "id": "F132",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 0,
+      "my": 168.1,
+      "mz": 0
+    },
+    "ly": 7.8,
+    "lz": 7.8,
+    "maxDimension": 246.3,
+    "restrained": false
+  },
+  {
+    "id": "F133",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 0,
+      "my": 81.5,
+      "mz": 0
+    },
+    "ly": 8.5,
+    "lz": 8.5,
+    "maxDimension": 196.1,
+    "restrained": true
+  },
+  {
+    "id": "F134",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 22.3,
+      "mz": 0
+    },
+    "ly": 8.84,
+    "lz": 3.95,
+    "maxDimension": 205.7,
+    "restrained": false
+  },
+  {
+    "id": "F135",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 0,
+      "my": 203.3,
+      "mz": 0
+    },
+    "ly": 9.36,
+    "lz": 4.77,
+    "maxDimension": 223,
+    "restrained": true
+  },
+  {
+    "id": "F136",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 0,
+      "my": 179.4,
+      "mz": 0
+    },
+    "ly": 6.09,
+    "lz": 6.09,
+    "maxDimension": 300.5,
+    "restrained": false
+  },
+  {
+    "id": "F137",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 173.4,
+      "mz": 0
+    },
+    "ly": 7.19,
+    "lz": 7.19,
+    "maxDimension": 399.2,
+    "restrained": true
+  },
+  {
+    "id": "F138",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 46.6,
+      "mz": 0
+    },
+    "ly": 9.16,
+    "lz": 6.06,
+    "maxDimension": 289.4,
+    "restrained": false
+  },
+  {
+    "id": "F139",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 0,
+      "my": 335.4,
+      "mz": 0
+    },
+    "ly": 9.86,
+    "lz": 5.83,
+    "maxDimension": 338.3,
+    "restrained": true
+  },
+  {
+    "id": "F140",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 0,
+      "my": 933.7,
+      "mz": 0
+    },
+    "ly": 7.99,
+    "lz": 7.99,
+    "maxDimension": 554.3,
+    "restrained": false
+  },
+  {
+    "id": "F141",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 0,
+      "my": 940.3,
+      "mz": 0
+    },
+    "ly": 9.95,
+    "lz": 9.95,
+    "maxDimension": 584.1,
+    "restrained": true
+  },
+  {
+    "id": "F142",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 0,
+      "my": 971.9,
+      "mz": 0
+    },
+    "ly": 9.27,
+    "lz": 2.18,
+    "maxDimension": 527.2,
+    "restrained": false
+  },
+  {
+    "id": "F143",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 11.7,
+      "mz": 0
+    },
+    "ly": 9.45,
+    "lz": 5.59,
+    "maxDimension": 436,
+    "restrained": true
+  },
+  {
+    "id": "F144",
+    "grade": "S355",
+    "family": "PFC",
+    "actions": {
+      "n": 0,
+      "my": 44.5,
+      "mz": 0
+    },
+    "ly": 6.39,
+    "lz": 6.39,
+    "maxDimension": 690.9,
+    "restrained": false
+  },
+  {
+    "id": "F145",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 0,
+      "my": 1235.4,
+      "mz": 0
+    },
+    "ly": 1.55,
+    "lz": 6.15,
+    "maxDimension": 693.9,
+    "restrained": false
+  },
+  {
+    "id": "F146",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 0,
+      "my": 1208.9,
+      "mz": 0
+    },
+    "ly": 7.31,
+    "lz": 4.22,
+    "maxDimension": 632.4,
+    "restrained": true
+  },
+  {
+    "id": "F147",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 99.1,
+      "mz": 0
+    },
+    "ly": 7.57,
+    "lz": 7.57,
+    "maxDimension": 915.3,
+    "restrained": false
+  },
+  {
+    "id": "F148",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 0,
+      "my": 849.6,
+      "mz": 0
+    },
+    "ly": 8.75,
+    "lz": 8.75,
+    "maxDimension": 967.8,
+    "restrained": true
+  },
+  {
+    "id": "F149",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 0,
+      "my": 674,
+      "mz": 0
+    },
+    "ly": 5.48,
+    "lz": 9.83,
+    "maxDimension": 909.5,
+    "restrained": false
+  },
+  {
+    "id": "F150",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 0,
+      "my": 2047.6,
+      "mz": 0
+    },
+    "ly": 2.6,
+    "lz": 6.36,
+    "maxDimension": 943.3,
+    "restrained": true
+  },
+  {
+    "id": "F151",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 132.6
+    },
+    "ly": 0.5,
+    "lz": 1.36,
+    "maxDimension": 215.4,
+    "restrained": false
+  },
+  {
+    "id": "F152",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 13.3
+    },
+    "ly": 0.91,
+    "lz": 1.52,
+    "maxDimension": 172.9,
+    "restrained": true
+  },
+  {
+    "id": "F153",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 121.1
+    },
+    "ly": 2.03,
+    "lz": 2.03,
+    "maxDimension": 324.4,
+    "restrained": false
+  },
+  {
+    "id": "F154",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 195.8
+    },
+    "ly": 2.89,
+    "lz": 2.08,
+    "maxDimension": 328.2,
+    "restrained": false
+  },
+  {
+    "id": "F155",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 22.5
+    },
+    "ly": 1.89,
+    "lz": 1.44,
+    "maxDimension": 523,
+    "restrained": false
+  },
+  {
+    "id": "F156",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 10.9
+    },
+    "ly": 1.49,
+    "lz": 2.37,
+    "maxDimension": 618.4,
+    "restrained": false
+  },
+  {
+    "id": "F157",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 866.8
+    },
+    "ly": 0.99,
+    "lz": 1.32,
+    "maxDimension": 928.3,
+    "restrained": false
+  },
+  {
+    "id": "F158",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 42.4
+    },
+    "ly": 13.46,
+    "lz": 13.46,
+    "maxDimension": 143.9,
+    "restrained": false
+  },
+  {
+    "id": "F159",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 18.4
+    },
+    "ly": 13.8,
+    "lz": 5.21,
+    "maxDimension": 244.5,
+    "restrained": false
+  },
+  {
+    "id": "F160",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 8.2
+    },
+    "ly": 11.86,
+    "lz": 9.76,
+    "maxDimension": 350.5,
+    "restrained": false
+  },
+  {
+    "id": "F161",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 101.1
+    },
+    "ly": 9.41,
+    "lz": 14.63,
+    "maxDimension": 381.3,
+    "restrained": true
+  },
+  {
+    "id": "F162",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 1170.8
+    },
+    "ly": 11.62,
+    "lz": 4.84,
+    "maxDimension": 430,
+    "restrained": false
+  },
+  {
+    "id": "F163",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 1098.9
+    },
+    "ly": 3.04,
+    "lz": 10.97,
+    "maxDimension": 787.3,
+    "restrained": false
+  },
+  {
+    "id": "F164",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 1012.2
+    },
+    "ly": 14.23,
+    "lz": 14.23,
+    "maxDimension": 915.8,
+    "restrained": false
+  },
+  {
+    "id": "F165",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 12.4
+    },
+    "ly": 7.8,
+    "lz": 11.28,
+    "maxDimension": 804.6,
+    "restrained": false
+  },
+  {
+    "id": "F166",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 5
+    },
+    "ly": 0.59,
+    "lz": 3.02,
+    "maxDimension": 189.1,
+    "restrained": false
+  },
+  {
+    "id": "F167",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 85.7
+    },
+    "ly": 3.51,
+    "lz": 4.57,
+    "maxDimension": 358,
+    "restrained": false
+  },
+  {
+    "id": "F168",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 31.4
+    },
+    "ly": 4.41,
+    "lz": 2.22,
+    "maxDimension": 423.7,
+    "restrained": false
+  },
+  {
+    "id": "F169",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 35.4
+    },
+    "ly": 6.68,
+    "lz": 6.68,
+    "maxDimension": 221.9,
+    "restrained": false
+  },
+  {
+    "id": "F170",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 9.1
+    },
+    "ly": 6.73,
+    "lz": 3.41,
+    "maxDimension": 216.4,
+    "restrained": false
+  },
+  {
+    "id": "F171",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 253.5
+    },
+    "ly": 9.69,
+    "lz": 9.69,
+    "maxDimension": 348.3,
+    "restrained": false
+  },
+  {
+    "id": "F172",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 367.8
+    },
+    "ly": 5.27,
+    "lz": 7.51,
+    "maxDimension": 262.4,
+    "restrained": false
+  },
+  {
+    "id": "F173",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 22.9
+    },
+    "ly": 7.82,
+    "lz": 4.69,
+    "maxDimension": 577.1,
+    "restrained": false
+  },
+  {
+    "id": "F174",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 70.1
+    },
+    "ly": 9.76,
+    "lz": 9.76,
+    "maxDimension": 791.1,
+    "restrained": false
+  },
+  {
+    "id": "F175",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 0,
+      "my": 0,
+      "mz": 315.7
+    },
+    "ly": 1.85,
+    "lz": 6.22,
+    "maxDimension": 875.2,
+    "restrained": false
+  },
+  {
+    "id": "F176",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 1871.7,
+      "my": 25.8,
+      "mz": 0
+    },
+    "ly": 1.15,
+    "lz": 1.15,
+    "maxDimension": 222.2,
+    "restrained": false
+  },
+  {
+    "id": "F177",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 1253.1,
+      "my": 48.8,
+      "mz": 0
+    },
+    "ly": 0.79,
+    "lz": 0.79,
+    "maxDimension": 225.5,
+    "restrained": true
+  },
+  {
+    "id": "F178",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 438.8,
+      "my": 110,
+      "mz": 0
+    },
+    "ly": 1.59,
+    "lz": 1.95,
+    "maxDimension": 220.1,
+    "restrained": false
+  },
+  {
+    "id": "F179",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 94.2,
+      "my": 11.9,
+      "mz": 0
+    },
+    "ly": 0.79,
+    "lz": 0.5,
+    "maxDimension": 203.3,
+    "restrained": false
+  },
+  {
+    "id": "F180",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 636.7,
+      "my": 21,
+      "mz": 0
+    },
+    "ly": 0.5,
+    "lz": 2.24,
+    "maxDimension": 125.8,
+    "restrained": true
+  },
+  {
+    "id": "F181",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 3412.1,
+      "my": 27.2,
+      "mz": 0
+    },
+    "ly": 2.8,
+    "lz": 2.8,
+    "maxDimension": 284.3,
+    "restrained": false
+  },
+  {
+    "id": "F182",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 2350.4,
+      "my": 362.4,
+      "mz": 0
+    },
+    "ly": 0.94,
+    "lz": 0.94,
+    "maxDimension": 380.7,
+    "restrained": true
+  },
+  {
+    "id": "F183",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 865.3,
+      "my": 272.8,
+      "mz": 0
+    },
+    "ly": 1.11,
+    "lz": 0.87,
+    "maxDimension": 306.9,
+    "restrained": false
+  },
+  {
+    "id": "F184",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 3034.4,
+      "my": 48.8,
+      "mz": 0
+    },
+    "ly": 0.83,
+    "lz": 2.07,
+    "maxDimension": 377.3,
+    "restrained": false
+  },
+  {
+    "id": "F185",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 7346.4,
+      "my": 352.4,
+      "mz": 0
+    },
+    "ly": 0.76,
+    "lz": 2.37,
+    "maxDimension": 395.9,
+    "restrained": true
+  },
+  {
+    "id": "F186",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 5571.1,
+      "my": 215.9,
+      "mz": 0
+    },
+    "ly": 2.04,
+    "lz": 2.04,
+    "maxDimension": 568.6,
+    "restrained": false
+  },
+  {
+    "id": "F187",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 326.6,
+      "my": 1158.5,
+      "mz": 0
+    },
+    "ly": 1.57,
+    "lz": 1.57,
+    "maxDimension": 549.8,
+    "restrained": true
+  },
+  {
+    "id": "F188",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 1001.9,
+      "my": 299.9,
+      "mz": 0
+    },
+    "ly": 1.41,
+    "lz": 0.9,
+    "maxDimension": 514.5,
+    "restrained": false
+  },
+  {
+    "id": "F189",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 2314.6,
+      "my": 723.8,
+      "mz": 0
+    },
+    "ly": 2.17,
+    "lz": 1.07,
+    "maxDimension": 540.5,
+    "restrained": false
+  },
+  {
+    "id": "F190",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 3053,
+      "my": 46.3,
+      "mz": 0
+    },
+    "ly": 0.54,
+    "lz": 0.5,
+    "maxDimension": 526.8,
+    "restrained": true
+  },
+  {
+    "id": "F191",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 89.3,
+      "my": 1384.6,
+      "mz": 0
+    },
+    "ly": 0.69,
+    "lz": 0.69,
+    "maxDimension": 721.8,
+    "restrained": false
+  },
+  {
+    "id": "F192",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 2898.4,
+      "my": 219.1,
+      "mz": 0
+    },
+    "ly": 2.39,
+    "lz": 2.39,
+    "maxDimension": 745,
+    "restrained": true
+  },
+  {
+    "id": "F193",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 1312,
+      "my": 574.9,
+      "mz": 0
+    },
+    "ly": 2.89,
+    "lz": 1.22,
+    "maxDimension": 631.7,
+    "restrained": false
+  },
+  {
+    "id": "F194",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 589.9,
+      "my": 286.1,
+      "mz": 0
+    },
+    "ly": 1.15,
+    "lz": 1.01,
+    "maxDimension": 722.2,
+    "restrained": false
+  },
+  {
+    "id": "F195",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 4091.9,
+      "my": 761.2,
+      "mz": 0
+    },
+    "ly": 1.39,
+    "lz": 2.17,
+    "maxDimension": 777.1,
+    "restrained": true
+  },
+  {
+    "id": "F196",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 7514.6,
+      "my": 1544.6,
+      "mz": 0
+    },
+    "ly": 1.52,
+    "lz": 1.52,
+    "maxDimension": 952.2,
+    "restrained": false
+  },
+  {
+    "id": "F197",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 3759.5,
+      "my": 235.8,
+      "mz": 0
+    },
+    "ly": 2,
+    "lz": 2,
+    "maxDimension": 820.4,
+    "restrained": true
+  },
+  {
+    "id": "F198",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 1258.8,
+      "my": 82.1,
+      "mz": 0
+    },
+    "ly": 0.5,
+    "lz": 2.72,
+    "maxDimension": 853.1,
+    "restrained": false
+  },
+  {
+    "id": "F199",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 388,
+      "my": 1587.4,
+      "mz": 0
+    },
+    "ly": 0.85,
+    "lz": 1.03,
+    "maxDimension": 943.7,
+    "restrained": false
+  },
+  {
+    "id": "F200",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 2497.6,
+      "my": 936.5,
+      "mz": 0
+    },
+    "ly": 2.4,
+    "lz": 1.1,
+    "maxDimension": 836.9,
+    "restrained": true
+  },
+  {
+    "id": "F201",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 269.8,
+      "my": 17.3,
+      "mz": 0
+    },
+    "ly": 12.18,
+    "lz": 12.18,
+    "maxDimension": 247.4,
+    "restrained": false
+  },
+  {
+    "id": "F202",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 125.6,
+      "my": 62.1,
+      "mz": 0
+    },
+    "ly": 14.06,
+    "lz": 14.06,
+    "maxDimension": 213.1,
+    "restrained": true
+  },
+  {
+    "id": "F203",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 484.6,
+      "my": 39.3,
+      "mz": 0
+    },
+    "ly": 10.65,
+    "lz": 7.15,
+    "maxDimension": 208,
+    "restrained": false
+  },
+  {
+    "id": "F204",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 88.2,
+      "my": 24.1,
+      "mz": 0
+    },
+    "ly": 10.03,
+    "lz": 6.72,
+    "maxDimension": 205.8,
+    "restrained": false
+  },
+  {
+    "id": "F205",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 94.9,
+      "my": 122.9,
+      "mz": 0
+    },
+    "ly": 11.14,
+    "lz": 11.14,
+    "maxDimension": 297.2,
+    "restrained": false
+  },
+  {
+    "id": "F206",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 137.7,
+      "my": 152.7,
+      "mz": 0
+    },
+    "ly": 12.65,
+    "lz": 12.65,
+    "maxDimension": 365.7,
+    "restrained": true
+  },
+  {
+    "id": "F207",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 792.4,
+      "my": 63.8,
+      "mz": 0
+    },
+    "ly": 12.84,
+    "lz": 2.88,
+    "maxDimension": 353.2,
+    "restrained": false
+  },
+  {
+    "id": "F208",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 194.2,
+      "my": 102.4,
+      "mz": 0
+    },
+    "ly": 13.86,
+    "lz": 3.24,
+    "maxDimension": 309.7,
+    "restrained": false
+  },
+  {
+    "id": "F209",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 155.7,
+      "my": 158.5,
+      "mz": 0
+    },
+    "ly": 11.43,
+    "lz": 6.64,
+    "maxDimension": 388.5,
+    "restrained": true
+  },
+  {
+    "id": "F210",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 403.2,
+      "my": 179.5,
+      "mz": 0
+    },
+    "ly": 13.02,
+    "lz": 13.02,
+    "maxDimension": 531.1,
+    "restrained": false
+  },
+  {
+    "id": "F211",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 3916.8,
+      "my": 28.5,
+      "mz": 0
+    },
+    "ly": 13.62,
+    "lz": 13.62,
+    "maxDimension": 564.5,
+    "restrained": true
+  },
+  {
+    "id": "F212",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 3717.3,
+      "my": 97.9,
+      "mz": 0
+    },
+    "ly": 11.22,
+    "lz": 13.58,
+    "maxDimension": 514.4,
+    "restrained": false
+  },
+  {
+    "id": "F213",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 1107.3,
+      "my": 1683.6,
+      "mz": 0
+    },
+    "ly": 4.78,
+    "lz": 14.35,
+    "maxDimension": 498.4,
+    "restrained": false
+  },
+  {
+    "id": "F214",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 1043.5,
+      "my": 829.2,
+      "mz": 0
+    },
+    "ly": 10.85,
+    "lz": 3.69,
+    "maxDimension": 564.2,
+    "restrained": true
+  },
+  {
+    "id": "F215",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 1835.5,
+      "my": 343.6,
+      "mz": 0
+    },
+    "ly": 11.62,
+    "lz": 11.62,
+    "maxDimension": 600.1,
+    "restrained": false
+  },
+  {
+    "id": "F216",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 579.3,
+      "my": 37.1,
+      "mz": 0
+    },
+    "ly": 13.49,
+    "lz": 13.49,
+    "maxDimension": 755.2,
+    "restrained": true
+  },
+  {
+    "id": "F217",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 615.8,
+      "my": 1799.1,
+      "mz": 0
+    },
+    "ly": 8.89,
+    "lz": 13.34,
+    "maxDimension": 749.9,
+    "restrained": false
+  },
+  {
+    "id": "F218",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 1545.7,
+      "my": 1620.7,
+      "mz": 0
+    },
+    "ly": 12.65,
+    "lz": 7.53,
+    "maxDimension": 797.2,
+    "restrained": false
+  },
+  {
+    "id": "F219",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 277.7,
+      "my": 262.7,
+      "mz": 0
+    },
+    "ly": 10.93,
+    "lz": 3.18,
+    "maxDimension": 672.9,
+    "restrained": true
+  },
+  {
+    "id": "F220",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 233.8,
+      "my": 177.7,
+      "mz": 0
+    },
+    "ly": 11.96,
+    "lz": 11.96,
+    "maxDimension": 971.5,
+    "restrained": false
+  },
+  {
+    "id": "F221",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 89.5,
+      "my": 2201.4,
+      "mz": 0
+    },
+    "ly": 12.32,
+    "lz": 12.32,
+    "maxDimension": 979.5,
+    "restrained": true
+  },
+  {
+    "id": "F222",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 91.9,
+      "my": 11.8,
+      "mz": 0
+    },
+    "ly": 9.16,
+    "lz": 11.24,
+    "maxDimension": 991,
+    "restrained": false
+  },
+  {
+    "id": "F223",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 4463.6,
+      "my": 922.8,
+      "mz": 0
+    },
+    "ly": 13.56,
+    "lz": 6.56,
+    "maxDimension": 853.9,
+    "restrained": false
+  },
+  {
+    "id": "F224",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 925.7,
+      "my": 32.8,
+      "mz": 0
+    },
+    "ly": 4.13,
+    "lz": 12.7,
+    "maxDimension": 862.3,
+    "restrained": true
+  },
+  {
+    "id": "F225",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 145.7,
+      "my": 25.1,
+      "mz": 0
+    },
+    "ly": 4.35,
+    "lz": 4.35,
+    "maxDimension": 139.1,
+    "restrained": false
+  },
+  {
+    "id": "F226",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 948.7,
+      "my": 37.6,
+      "mz": 0
+    },
+    "ly": 4.84,
+    "lz": 4.84,
+    "maxDimension": 240,
+    "restrained": true
+  },
+  {
+    "id": "F227",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 222.8,
+      "my": 15.6,
+      "mz": 0
+    },
+    "ly": 1.17,
+    "lz": 3.35,
+    "maxDimension": 234.5,
+    "restrained": false
+  },
+  {
+    "id": "F228",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 146.1,
+      "my": 69.4,
+      "mz": 0
+    },
+    "ly": 4.1,
+    "lz": 3.11,
+    "maxDimension": 221.3,
+    "restrained": false
+  },
+  {
+    "id": "F229",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 470.8,
+      "my": 29.6,
+      "mz": 0
+    },
+    "ly": 4.2,
+    "lz": 1.74,
+    "maxDimension": 224.6,
+    "restrained": true
+  },
+  {
+    "id": "F230",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 89,
+      "my": 11.9,
+      "mz": 0
+    },
+    "ly": 5.04,
+    "lz": 5.04,
+    "maxDimension": 263.3,
+    "restrained": false
+  },
+  {
+    "id": "F231",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 199.4,
+      "my": 69.9,
+      "mz": 0
+    },
+    "ly": 4.53,
+    "lz": 4.53,
+    "maxDimension": 359.3,
+    "restrained": true
+  },
+  {
+    "id": "F232",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 499.5,
+      "my": 19,
+      "mz": 0
+    },
+    "ly": 4.4,
+    "lz": 5.19,
+    "maxDimension": 371.2,
+    "restrained": false
+  },
+  {
+    "id": "F233",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 359.1,
+      "my": 671.5,
+      "mz": 0
+    },
+    "ly": 1.54,
+    "lz": 3.68,
+    "maxDimension": 337.4,
+    "restrained": false
+  },
+  {
+    "id": "F234",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 2814.8,
+      "my": 10.3,
+      "mz": 0
+    },
+    "ly": 5.53,
+    "lz": 4.16,
+    "maxDimension": 366,
+    "restrained": true
+  },
+  {
+    "id": "F235",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 100.2,
+      "my": 247.4,
+      "mz": 0
+    },
+    "ly": 4.02,
+    "lz": 4.02,
+    "maxDimension": 596.6,
+    "restrained": false
+  },
+  {
+    "id": "F236",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 1944.9,
+      "my": 244.9,
+      "mz": 0
+    },
+    "ly": 5.03,
+    "lz": 5.03,
+    "maxDimension": 597.8,
+    "restrained": true
+  },
+  {
+    "id": "F237",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 4000.4,
+      "my": 648.5,
+      "mz": 0
+    },
+    "ly": 4.17,
+    "lz": 3.38,
+    "maxDimension": 575.8,
+    "restrained": false
+  },
+  {
+    "id": "F238",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 2475.2,
+      "my": 247.7,
+      "mz": 0
+    },
+    "ly": 5.26,
+    "lz": 2.92,
+    "maxDimension": 482.1,
+    "restrained": false
+  },
+  {
+    "id": "F239",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 227.8,
+      "my": 57.6,
+      "mz": 0
+    },
+    "ly": 5.4,
+    "lz": 2.49,
+    "maxDimension": 405.5,
+    "restrained": true
+  },
+  {
+    "id": "F240",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 1034.2,
+      "my": 520.9,
+      "mz": 0
+    },
+    "ly": 3.66,
+    "lz": 3.66,
+    "maxDimension": 778.4,
+    "restrained": false
+  },
+  {
+    "id": "F241",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 5919.6,
+      "my": 406.3,
+      "mz": 0
+    },
+    "ly": 3.8,
+    "lz": 3.8,
+    "maxDimension": 645.6,
+    "restrained": false
+  },
+  {
+    "id": "F242",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 2435.3,
+      "my": 434.5,
+      "mz": 0
+    },
+    "ly": 3.87,
+    "lz": 3.87,
+    "maxDimension": 651,
+    "restrained": true
+  },
+  {
+    "id": "F243",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 8324.1,
+      "my": 59,
+      "mz": 0
+    },
+    "ly": 3.32,
+    "lz": 4.53,
+    "maxDimension": 735.5,
+    "restrained": false
+  },
+  {
+    "id": "F244",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 3464.7,
+      "my": 1680.7,
+      "mz": 0
+    },
+    "ly": 2.34,
+    "lz": 4.52,
+    "maxDimension": 679.1,
+    "restrained": false
+  },
+  {
+    "id": "F245",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 6935.7,
+      "my": 226.1,
+      "mz": 0
+    },
+    "ly": 5.61,
+    "lz": 1.77,
+    "maxDimension": 632.9,
+    "restrained": true
+  },
+  {
+    "id": "F246",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 576.9,
+      "my": 915.1,
+      "mz": 0
+    },
+    "ly": 5.71,
+    "lz": 5.71,
+    "maxDimension": 875.9,
+    "restrained": false
+  },
+  {
+    "id": "F247",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 2388.9,
+      "my": 394.2,
+      "mz": 0
+    },
+    "ly": 5.7,
+    "lz": 5.7,
+    "maxDimension": 822.9,
+    "restrained": false
+  },
+  {
+    "id": "F248",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 5163.4,
+      "my": 1858.5,
+      "mz": 0
+    },
+    "ly": 3.67,
+    "lz": 3.67,
+    "maxDimension": 812.4,
+    "restrained": true
+  },
+  {
+    "id": "F249",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 2450.4,
+      "my": 412.4,
+      "mz": 0
+    },
+    "ly": 3.42,
+    "lz": 4.74,
+    "maxDimension": 917.3,
+    "restrained": false
+  },
+  {
+    "id": "F250",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 7851.2,
+      "my": 188.4,
+      "mz": 0
+    },
+    "ly": 4.3,
+    "lz": 5.73,
+    "maxDimension": 819.5,
+    "restrained": false
+  },
+  {
+    "id": "F251",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 2417.9,
+      "my": 11.6,
+      "mz": 0
+    },
+    "ly": 2.78,
+    "lz": 5.73,
+    "maxDimension": 988.2,
+    "restrained": true
+  },
+  {
+    "id": "F252",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 212,
+      "my": 30.1,
+      "mz": 0
+    },
+    "ly": 8.85,
+    "lz": 8.85,
+    "maxDimension": 212.1,
+    "restrained": false
+  },
+  {
+    "id": "F253",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 1292.4,
+      "my": 12,
+      "mz": 0
+    },
+    "ly": 7.24,
+    "lz": 6.17,
+    "maxDimension": 215.3,
+    "restrained": false
+  },
+  {
+    "id": "F254",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 117.3,
+      "my": 221,
+      "mz": 0
+    },
+    "ly": 7.61,
+    "lz": 1.3,
+    "maxDimension": 228.8,
+    "restrained": false
+  },
+  {
+    "id": "F255",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 405.2,
+      "my": 47.5,
+      "mz": 0
+    },
+    "ly": 4.22,
+    "lz": 6.13,
+    "maxDimension": 234.2,
+    "restrained": true
+  },
+  {
+    "id": "F256",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 259.3,
+      "my": 82,
+      "mz": 0
+    },
+    "ly": 7.33,
+    "lz": 7.33,
+    "maxDimension": 273.1,
+    "restrained": false
+  },
+  {
+    "id": "F257",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 314.6,
+      "my": 110.4,
+      "mz": 0
+    },
+    "ly": 7.42,
+    "lz": 7.42,
+    "maxDimension": 306.3,
+    "restrained": true
+  },
+  {
+    "id": "F258",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 406.8,
+      "my": 147.6,
+      "mz": 0
+    },
+    "ly": 7.25,
+    "lz": 5.63,
+    "maxDimension": 319.3,
+    "restrained": false
+  },
+  {
+    "id": "F259",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 133.9,
+      "my": 28.8,
+      "mz": 0
+    },
+    "ly": 0.87,
+    "lz": 6.52,
+    "maxDimension": 306.9,
+    "restrained": false
+  },
+  {
+    "id": "F260",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 413.9,
+      "my": 716.2,
+      "mz": 0
+    },
+    "ly": 1.27,
+    "lz": 6.58,
+    "maxDimension": 397,
+    "restrained": true
+  },
+  {
+    "id": "F261",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 2846.8,
+      "my": 312.9,
+      "mz": 0
+    },
+    "ly": 7.27,
+    "lz": 7.27,
+    "maxDimension": 502.1,
+    "restrained": false
+  },
+  {
+    "id": "F262",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 7458.4,
+      "my": 36.7,
+      "mz": 0
+    },
+    "ly": 9.26,
+    "lz": 9.26,
+    "maxDimension": 505.1,
+    "restrained": true
+  },
+  {
+    "id": "F263",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 349.2,
+      "my": 897.7,
+      "mz": 0
+    },
+    "ly": 9.52,
+    "lz": 2.35,
+    "maxDimension": 509.3,
+    "restrained": false
+  },
+  {
+    "id": "F264",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 3859,
+      "my": 85.4,
+      "mz": 0
+    },
+    "ly": 7.17,
+    "lz": 1.03,
+    "maxDimension": 499.9,
+    "restrained": false
+  },
+  {
+    "id": "F265",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 387.2,
+      "my": 785.8,
+      "mz": 0
+    },
+    "ly": 4.66,
+    "lz": 9.87,
+    "maxDimension": 497.9,
+    "restrained": true
+  },
+  {
+    "id": "F266",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 168.2,
+      "my": 739,
+      "mz": 0
+    },
+    "ly": 6.64,
+    "lz": 6.64,
+    "maxDimension": 729.9,
+    "restrained": false
+  },
+  {
+    "id": "F267",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 257.5,
+      "my": 2110.6,
+      "mz": 0
+    },
+    "ly": 7.05,
+    "lz": 7.05,
+    "maxDimension": 717.2,
+    "restrained": true
+  },
+  {
+    "id": "F268",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 789.4,
+      "my": 15,
+      "mz": 0
+    },
+    "ly": 9.14,
+    "lz": 1.48,
+    "maxDimension": 659.4,
+    "restrained": false
+  },
+  {
+    "id": "F269",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 3850.8,
+      "my": 114.1,
+      "mz": 0
+    },
+    "ly": 6.56,
+    "lz": 7.92,
+    "maxDimension": 798.5,
+    "restrained": false
+  },
+  {
+    "id": "F270",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 342,
+      "my": 1440.3,
+      "mz": 0
+    },
+    "ly": 2.57,
+    "lz": 7.43,
+    "maxDimension": 610,
+    "restrained": true
+  },
+  {
+    "id": "F271",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 1694.5,
+      "my": 49.1,
+      "mz": 0
+    },
+    "ly": 6.23,
+    "lz": 6.23,
+    "maxDimension": 892,
+    "restrained": false
+  },
+  {
+    "id": "F272",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 951.9,
+      "my": 1845.8,
+      "mz": 0
+    },
+    "ly": 9.28,
+    "lz": 9.28,
+    "maxDimension": 882.6,
+    "restrained": true
+  },
+  {
+    "id": "F273",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 195.4,
+      "my": 61.4,
+      "mz": 0
+    },
+    "ly": 2.95,
+    "lz": 6.58,
+    "maxDimension": 890.5,
+    "restrained": false
+  },
+  {
+    "id": "F274",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 2141.5,
+      "my": 11.7,
+      "mz": 0
+    },
+    "ly": 7.42,
+    "lz": 9.82,
+    "maxDimension": 812.7,
+    "restrained": false
+  },
+  {
+    "id": "F275",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 3460.4,
+      "my": 28.2,
+      "mz": 0
+    },
+    "ly": 9.26,
+    "lz": 6.51,
+    "maxDimension": 918.7,
+    "restrained": true
+  },
+  {
+    "id": "F276",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 1906.1,
+      "my": 0,
+      "mz": 7.5
+    },
+    "ly": 2.98,
+    "lz": 2.98,
+    "maxDimension": 237.2,
+    "restrained": false
+  },
+  {
+    "id": "F277",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 1059.2,
+      "my": 0,
+      "mz": 65.5
+    },
+    "ly": 0.94,
+    "lz": 0.94,
+    "maxDimension": 249.2,
+    "restrained": true
+  },
+  {
+    "id": "F278",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 339,
+      "my": 0,
+      "mz": 44.3
+    },
+    "ly": 0.5,
+    "lz": 1.97,
+    "maxDimension": 245.1,
+    "restrained": false
+  },
+  {
+    "id": "F279",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 1165,
+      "my": 0,
+      "mz": 71.7
+    },
+    "ly": 0.95,
+    "lz": 0.62,
+    "maxDimension": 245.4,
+    "restrained": true
+  },
+  {
+    "id": "F280",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 389.3,
+      "my": 0,
+      "mz": 11
+    },
+    "ly": 0.66,
+    "lz": 0.66,
+    "maxDimension": 275.8,
+    "restrained": false
+  },
+  {
+    "id": "F281",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 110.3,
+      "my": 0,
+      "mz": 181.2
+    },
+    "ly": 2.13,
+    "lz": 0.57,
+    "maxDimension": 375.8,
+    "restrained": false
+  },
+  {
+    "id": "F282",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 3355.8,
+      "my": 0,
+      "mz": 6.9
+    },
+    "ly": 0.5,
+    "lz": 0.84,
+    "maxDimension": 385.6,
+    "restrained": true
+  },
+  {
+    "id": "F283",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 214,
+      "my": 0,
+      "mz": 22.8
+    },
+    "ly": 2.71,
+    "lz": 2.71,
+    "maxDimension": 554.3,
+    "restrained": false
+  },
+  {
+    "id": "F284",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 375.4,
+      "my": 0,
+      "mz": 23.7
+    },
+    "ly": 1.11,
+    "lz": 1.11,
+    "maxDimension": 453.9,
+    "restrained": true
+  },
+  {
+    "id": "F285",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 2306.1,
+      "my": 0,
+      "mz": 362.3
+    },
+    "ly": 1.34,
+    "lz": 0.77,
+    "maxDimension": 417,
+    "restrained": false
+  },
+  {
+    "id": "F286",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 3541.5,
+      "my": 0,
+      "mz": 42.8
+    },
+    "ly": 0.5,
+    "lz": 2.45,
+    "maxDimension": 540.4,
+    "restrained": true
+  },
+  {
+    "id": "F287",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 1284.6,
+      "my": 0,
+      "mz": 14.7
+    },
+    "ly": 2.99,
+    "lz": 2.99,
+    "maxDimension": 663.5,
+    "restrained": false
+  },
+  {
+    "id": "F288",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 311.6,
+      "my": 0,
+      "mz": 54.8
+    },
+    "ly": 0.54,
+    "lz": 0.54,
+    "maxDimension": 736.9,
+    "restrained": true
+  },
+  {
+    "id": "F289",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 142.1,
+      "my": 0,
+      "mz": 6.9
+    },
+    "ly": 2.04,
+    "lz": 2.6,
+    "maxDimension": 756.3,
+    "restrained": false
+  },
+  {
+    "id": "F290",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 7028.7,
+      "my": 0,
+      "mz": 815.6
+    },
+    "ly": 0.84,
+    "lz": 1,
+    "maxDimension": 692.9,
+    "restrained": true
+  },
+  {
+    "id": "F291",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 7583.6,
+      "my": 0,
+      "mz": 757.6
+    },
+    "ly": 0.68,
+    "lz": 0.68,
+    "maxDimension": 890.9,
+    "restrained": false
+  },
+  {
+    "id": "F292",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 911.8,
+      "my": 0,
+      "mz": 6.9
+    },
+    "ly": 0.89,
+    "lz": 0.89,
+    "maxDimension": 878.1,
+    "restrained": true
+  },
+  {
+    "id": "F293",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 3136.7,
+      "my": 0,
+      "mz": 189.5
+    },
+    "ly": 1.67,
+    "lz": 1.18,
+    "maxDimension": 901.1,
+    "restrained": false
+  },
+  {
+    "id": "F294",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 611.2,
+      "my": 0,
+      "mz": 56.9
+    },
+    "ly": 1.14,
+    "lz": 1.47,
+    "maxDimension": 935.5,
+    "restrained": true
+  },
+  {
+    "id": "F295",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 234,
+      "my": 0,
+      "mz": 5.9
+    },
+    "ly": 12.54,
+    "lz": 12.54,
+    "maxDimension": 188.9,
+    "restrained": false
+  },
+  {
+    "id": "F296",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 405.2,
+      "my": 0,
+      "mz": 5.9
+    },
+    "ly": 13.03,
+    "lz": 13.03,
+    "maxDimension": 246.3,
+    "restrained": true
+  },
+  {
+    "id": "F297",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 146.4,
+      "my": 0,
+      "mz": 15.3
+    },
+    "ly": 14.28,
+    "lz": 4.27,
+    "maxDimension": 235.1,
+    "restrained": false
+  },
+  {
+    "id": "F298",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 250.1,
+      "my": 0,
+      "mz": 30.9
+    },
+    "ly": 11.6,
+    "lz": 2.13,
+    "maxDimension": 232.4,
+    "restrained": true
+  },
+  {
+    "id": "F299",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 798.3,
+      "my": 0,
+      "mz": 258.1
+    },
+    "ly": 11.74,
+    "lz": 11.74,
+    "maxDimension": 397.1,
+    "restrained": false
+  },
+  {
+    "id": "F300",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 108.6,
+      "my": 0,
+      "mz": 68.7
+    },
+    "ly": 10.47,
+    "lz": 10.47,
+    "maxDimension": 250.9,
+    "restrained": true
+  },
+  {
+    "id": "F301",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 966.2,
+      "my": 0,
+      "mz": 149.5
+    },
+    "ly": 13.18,
+    "lz": 3.06,
+    "maxDimension": 379.9,
+    "restrained": false
+  },
+  {
+    "id": "F302",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 1251.3,
+      "my": 0,
+      "mz": 10.6
+    },
+    "ly": 14.25,
+    "lz": 8.23,
+    "maxDimension": 364.8,
+    "restrained": true
+  },
+  {
+    "id": "F303",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 1784.4,
+      "my": 0,
+      "mz": 16.8
+    },
+    "ly": 14.24,
+    "lz": 14.24,
+    "maxDimension": 587.1,
+    "restrained": false
+  },
+  {
+    "id": "F304",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 493.3,
+      "my": 0,
+      "mz": 918.7
+    },
+    "ly": 10.22,
+    "lz": 3.61,
+    "maxDimension": 556.4,
+    "restrained": false
+  },
+  {
+    "id": "F305",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 773.4,
+      "my": 0,
+      "mz": 632.3
+    },
+    "ly": 6.55,
+    "lz": 11.58,
+    "maxDimension": 484.6,
+    "restrained": true
+  },
+  {
+    "id": "F306",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 1487,
+      "my": 0,
+      "mz": 217.4
+    },
+    "ly": 12.92,
+    "lz": 12.92,
+    "maxDimension": 793.4,
+    "restrained": false
+  },
+  {
+    "id": "F307",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 3682.1,
+      "my": 0,
+      "mz": 17.4
+    },
+    "ly": 12.37,
+    "lz": 12.37,
+    "maxDimension": 636.3,
+    "restrained": true
+  },
+  {
+    "id": "F308",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 4266.8,
+      "my": 0,
+      "mz": 49.4
+    },
+    "ly": 11.25,
+    "lz": 5.86,
+    "maxDimension": 690.5,
+    "restrained": false
+  },
+  {
+    "id": "F309",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 458.8,
+      "my": 0,
+      "mz": 166.5
+    },
+    "ly": 1.91,
+    "lz": 10.82,
+    "maxDimension": 784.2,
+    "restrained": true
+  },
+  {
+    "id": "F310",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 1891.1,
+      "my": 0,
+      "mz": 17.8
+    },
+    "ly": 13.39,
+    "lz": 13.39,
+    "maxDimension": 828.8,
+    "restrained": false
+  },
+  {
+    "id": "F311",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 1177.2,
+      "my": 0,
+      "mz": 339.2
+    },
+    "ly": 14.25,
+    "lz": 14.25,
+    "maxDimension": 942.4,
+    "restrained": true
+  },
+  {
+    "id": "F312",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 527.9,
+      "my": 0,
+      "mz": 219.8
+    },
+    "ly": 3.38,
+    "lz": 11.46,
+    "maxDimension": 871,
+    "restrained": false
+  },
+  {
+    "id": "F313",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 155.3,
+      "my": 0,
+      "mz": 310.4
+    },
+    "ly": 14.26,
+    "lz": 4.3,
+    "maxDimension": 803.8,
+    "restrained": true
+  },
+  {
+    "id": "F314",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 447.6,
+      "my": 0,
+      "mz": 13.1
+    },
+    "ly": 3.67,
+    "lz": 3.67,
+    "maxDimension": 228.8,
+    "restrained": false
+  },
+  {
+    "id": "F315",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 208.9,
+      "my": 0,
+      "mz": 7.6
+    },
+    "ly": 5.48,
+    "lz": 2.01,
+    "maxDimension": 154.7,
+    "restrained": false
+  },
+  {
+    "id": "F316",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 547.9,
+      "my": 0,
+      "mz": 6.6
+    },
+    "ly": 4.95,
+    "lz": 5.94,
+    "maxDimension": 219.9,
+    "restrained": true
+  },
+  {
+    "id": "F317",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 228.2,
+      "my": 0,
+      "mz": 29.5
+    },
+    "ly": 5.79,
+    "lz": 5.79,
+    "maxDimension": 368.1,
+    "restrained": false
+  },
+  {
+    "id": "F318",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 3416.3,
+      "my": 0,
+      "mz": 6.8
+    },
+    "ly": 4.5,
+    "lz": 4.5,
+    "maxDimension": 282.3,
+    "restrained": true
+  },
+  {
+    "id": "F319",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 1770.5,
+      "my": 0,
+      "mz": 168.4
+    },
+    "ly": 2.77,
+    "lz": 3.98,
+    "maxDimension": 397.2,
+    "restrained": false
+  },
+  {
+    "id": "F320",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 1802.1,
+      "my": 0,
+      "mz": 517.2
+    },
+    "ly": 3.19,
+    "lz": 1.59,
+    "maxDimension": 395.1,
+    "restrained": true
+  },
+  {
+    "id": "F321",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 5685.9,
+      "my": 0,
+      "mz": 251.6
+    },
+    "ly": 5.8,
+    "lz": 5.8,
+    "maxDimension": 499.6,
+    "restrained": false
+  },
+  {
+    "id": "F322",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 914.3,
+      "my": 0,
+      "mz": 413
+    },
+    "ly": 5.64,
+    "lz": 5.64,
+    "maxDimension": 536.7,
+    "restrained": true
+  },
+  {
+    "id": "F323",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 80.8,
+      "my": 0,
+      "mz": 155.6
+    },
+    "ly": 0.7,
+    "lz": 4.45,
+    "maxDimension": 427.4,
+    "restrained": false
+  },
+  {
+    "id": "F324",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 455.5,
+      "my": 0,
+      "mz": 47.9
+    },
+    "ly": 0.89,
+    "lz": 4.22,
+    "maxDimension": 434.9,
+    "restrained": true
+  },
+  {
+    "id": "F325",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 3831,
+      "my": 0,
+      "mz": 579.6
+    },
+    "ly": 3.58,
+    "lz": 3.58,
+    "maxDimension": 793.8,
+    "restrained": false
+  },
+  {
+    "id": "F326",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 653.6,
+      "my": 0,
+      "mz": 183.2
+    },
+    "ly": 5.44,
+    "lz": 5.44,
+    "maxDimension": 761.8,
+    "restrained": true
+  },
+  {
+    "id": "F327",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 4095.4,
+      "my": 0,
+      "mz": 555.3
+    },
+    "ly": 5.99,
+    "lz": 0.84,
+    "maxDimension": 779.9,
+    "restrained": false
+  },
+  {
+    "id": "F328",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 1324.3,
+      "my": 0,
+      "mz": 272.6
+    },
+    "ly": 3.95,
+    "lz": 5.64,
+    "maxDimension": 650.2,
+    "restrained": true
+  },
+  {
+    "id": "F329",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 144.5,
+      "my": 0,
+      "mz": 383
+    },
+    "ly": 5.14,
+    "lz": 5.14,
+    "maxDimension": 894.5,
+    "restrained": false
+  },
+  {
+    "id": "F330",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 4426.5,
+      "my": 0,
+      "mz": 56.7
+    },
+    "ly": 5.7,
+    "lz": 1.28,
+    "maxDimension": 842.5,
+    "restrained": false
+  },
+  {
+    "id": "F331",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 3165.5,
+      "my": 0,
+      "mz": 993.5
+    },
+    "ly": 4.83,
+    "lz": 2.15,
+    "maxDimension": 818,
+    "restrained": true
+  },
+  {
+    "id": "F332",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 276.8,
+      "my": 0,
+      "mz": 16.4
+    },
+    "ly": 7.06,
+    "lz": 7.06,
+    "maxDimension": 245.2,
+    "restrained": false
+  },
+  {
+    "id": "F333",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 101.2,
+      "my": 0,
+      "mz": 22
+    },
+    "ly": 2.83,
+    "lz": 8.07,
+    "maxDimension": 242.9,
+    "restrained": false
+  },
+  {
+    "id": "F334",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 83.7,
+      "my": 0,
+      "mz": 55.7
+    },
+    "ly": 9.58,
+    "lz": 5.66,
+    "maxDimension": 166.7,
+    "restrained": true
+  },
+  {
+    "id": "F335",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 415.1,
+      "my": 0,
+      "mz": 369.7
+    },
+    "ly": 6.26,
+    "lz": 6.26,
+    "maxDimension": 362.2,
+    "restrained": false
+  },
+  {
+    "id": "F336",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 2180,
+      "my": 0,
+      "mz": 10.6
+    },
+    "ly": 9.43,
+    "lz": 9.43,
+    "maxDimension": 352.7,
+    "restrained": true
+  },
+  {
+    "id": "F337",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 203.5,
+      "my": 0,
+      "mz": 98.1
+    },
+    "ly": 6.19,
+    "lz": 2.4,
+    "maxDimension": 344.2,
+    "restrained": false
+  },
+  {
+    "id": "F338",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 196.4,
+      "my": 0,
+      "mz": 58.4
+    },
+    "ly": 9.67,
+    "lz": 1.35,
+    "maxDimension": 290.8,
+    "restrained": true
+  },
+  {
+    "id": "F339",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 1692.4,
+      "my": 0,
+      "mz": 6.8
+    },
+    "ly": 6.16,
+    "lz": 6.16,
+    "maxDimension": 584.9,
+    "restrained": false
+  },
+  {
+    "id": "F340",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 3570.6,
+      "my": 0,
+      "mz": 548.9
+    },
+    "ly": 6.5,
+    "lz": 6.5,
+    "maxDimension": 594.2,
+    "restrained": true
+  },
+  {
+    "id": "F341",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 5644.3,
+      "my": 0,
+      "mz": 560.1
+    },
+    "ly": 1.14,
+    "lz": 6.56,
+    "maxDimension": 494.5,
+    "restrained": false
+  },
+  {
+    "id": "F342",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 8682.7,
+      "my": 0,
+      "mz": 283.9
+    },
+    "ly": 8.51,
+    "lz": 5.9,
+    "maxDimension": 538.1,
+    "restrained": true
+  },
+  {
+    "id": "F343",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 3685.3,
+      "my": 0,
+      "mz": 799.9
+    },
+    "ly": 6.32,
+    "lz": 6.32,
+    "maxDimension": 743.6,
+    "restrained": false
+  },
+  {
+    "id": "F344",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 438.9,
+      "my": 0,
+      "mz": 157.6
+    },
+    "ly": 9.31,
+    "lz": 9.31,
+    "maxDimension": 733,
+    "restrained": true
+  },
+  {
+    "id": "F345",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 201.6,
+      "my": 0,
+      "mz": 129.3
+    },
+    "ly": 2.75,
+    "lz": 6.26,
+    "maxDimension": 721.6,
+    "restrained": false
+  },
+  {
+    "id": "F346",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 956.6,
+      "my": 0,
+      "mz": 227.9
+    },
+    "ly": 7.33,
+    "lz": 3.81,
+    "maxDimension": 613.2,
+    "restrained": true
+  },
+  {
+    "id": "F347",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 153.2,
+      "my": 0,
+      "mz": 130.7
+    },
+    "ly": 8.96,
+    "lz": 8.96,
+    "maxDimension": 942.2,
+    "restrained": false
+  },
+  {
+    "id": "F348",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 251,
+      "my": 0,
+      "mz": 44.4
+    },
+    "ly": 9.22,
+    "lz": 9.22,
+    "maxDimension": 860.2,
+    "restrained": true
+  },
+  {
+    "id": "F349",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 278.1,
+      "my": 0,
+      "mz": 64.8
+    },
+    "ly": 7.1,
+    "lz": 1.1,
+    "maxDimension": 899,
+    "restrained": false
+  },
+  {
+    "id": "F350",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 3663.7,
+      "my": 0,
+      "mz": 431.5
+    },
+    "ly": 8.96,
+    "lz": 7.27,
+    "maxDimension": 971.3,
+    "restrained": true
+  },
+  {
+    "id": "F351",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 743.9,
+      "my": 13,
+      "mz": 31.9
+    },
+    "ly": 2.99,
+    "lz": 2.99,
+    "maxDimension": 174.2,
+    "restrained": false
+  },
+  {
+    "id": "F352",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 210.7,
+      "my": 59.7,
+      "mz": 42.4
+    },
+    "ly": 2.98,
+    "lz": 2.98,
+    "maxDimension": 187.6,
+    "restrained": false
+  },
+  {
+    "id": "F353",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 1030.3,
+      "my": 16.7,
+      "mz": 35.6
+    },
+    "ly": 2.23,
+    "lz": 2.23,
+    "maxDimension": 160.4,
+    "restrained": true
+  },
+  {
+    "id": "F354",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 424.4,
+      "my": 25.3,
+      "mz": 107.4
+    },
+    "ly": 0.5,
+    "lz": 0.58,
+    "maxDimension": 241.3,
+    "restrained": false
+  },
+  {
+    "id": "F355",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 369,
+      "my": 136.6,
+      "mz": 12
+    },
+    "ly": 0.54,
+    "lz": 2.1,
+    "maxDimension": 233.5,
+    "restrained": false
+  },
+  {
+    "id": "F356",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 1761.4,
+      "my": 26.1,
+      "mz": 5.2
+    },
+    "ly": 0.53,
+    "lz": 0.79,
+    "maxDimension": 176.3,
+    "restrained": false
+  },
+  {
+    "id": "F357",
+    "grade": "S355",
+    "family": "J",
+    "actions": {
+      "n": 116,
+      "my": 26.2,
+      "mz": 10.7
+    },
+    "ly": 1,
+    "lz": 1.69,
+    "maxDimension": 207.3,
+    "restrained": true
+  },
+  {
+    "id": "F358",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 176.8,
+      "my": 214.2,
+      "mz": 69.6
+    },
+    "ly": 3,
+    "lz": 1.88,
+    "maxDimension": 248.7,
+    "restrained": true
+  },
+  {
+    "id": "F359",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 1170,
+      "my": 184,
+      "mz": 6.4
+    },
+    "ly": 2.83,
+    "lz": 2.83,
+    "maxDimension": 319.7,
+    "restrained": false
+  },
+  {
+    "id": "F360",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 134.3,
+      "my": 152.5,
+      "mz": 34.5
+    },
+    "ly": 2.14,
+    "lz": 2.14,
+    "maxDimension": 370.5,
+    "restrained": false
+  },
+  {
+    "id": "F361",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 83.8,
+      "my": 187.2,
+      "mz": 40
+    },
+    "ly": 0.88,
+    "lz": 0.88,
+    "maxDimension": 255.2,
+    "restrained": true
+  },
+  {
+    "id": "F362",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 1117.9,
+      "my": 22.3,
+      "mz": 171.3
+    },
+    "ly": 0.7,
+    "lz": 2.11,
+    "maxDimension": 264,
+    "restrained": false
+  },
+  {
+    "id": "F363",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 2661.4,
+      "my": 100.8,
+      "mz": 31.6
+    },
+    "ly": 0.62,
+    "lz": 1.89,
+    "maxDimension": 336.9,
+    "restrained": false
+  },
+  {
+    "id": "F364",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 3302.3,
+      "my": 232,
+      "mz": 131.2
+    },
+    "ly": 1.42,
+    "lz": 1.13,
+    "maxDimension": 343.7,
+    "restrained": false
+  },
+  {
+    "id": "F365",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 640.1,
+      "my": 73.7,
+      "mz": 232.5
+    },
+    "ly": 0.88,
+    "lz": 1.16,
+    "maxDimension": 265.8,
+    "restrained": true
+  },
+  {
+    "id": "F366",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 2804.5,
+      "my": 1658.5,
+      "mz": 173.4
+    },
+    "ly": 2.88,
+    "lz": 2.88,
+    "maxDimension": 507.6,
+    "restrained": false
+  },
+  {
+    "id": "F367",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 6463.7,
+      "my": 204.6,
+      "mz": 82
+    },
+    "ly": 2.68,
+    "lz": 2.68,
+    "maxDimension": 569.3,
+    "restrained": false
+  },
+  {
+    "id": "F368",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 637.2,
+      "my": 919.3,
+      "mz": 6.2
+    },
+    "ly": 2.94,
+    "lz": 2.94,
+    "maxDimension": 418.5,
+    "restrained": true
+  },
+  {
+    "id": "F369",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 2399.5,
+      "my": 240.1,
+      "mz": 248.1
+    },
+    "ly": 0.72,
+    "lz": 0.96,
+    "maxDimension": 409.7,
+    "restrained": false
+  },
+  {
+    "id": "F370",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 1618.8,
+      "my": 740.3,
+      "mz": 429.3
+    },
+    "ly": 0.9,
+    "lz": 2.6,
+    "maxDimension": 407.8,
+    "restrained": false
+  },
+  {
+    "id": "F371",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 3728.5,
+      "my": 797.7,
+      "mz": 164.9
+    },
+    "ly": 0.5,
+    "lz": 0.54,
+    "maxDimension": 521.7,
+    "restrained": false
+  },
+  {
+    "id": "F372",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 550.3,
+      "my": 13.4,
+      "mz": 137.4
+    },
+    "ly": 0.61,
+    "lz": 0.5,
+    "maxDimension": 593.2,
+    "restrained": true
+  },
+  {
+    "id": "F373",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 6810.5,
+      "my": 2082.8,
+      "mz": 49.7
+    },
+    "ly": 0.5,
+    "lz": 2.6,
+    "maxDimension": 482.9,
+    "restrained": true
+  },
+  {
+    "id": "F374",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 861.7,
+      "my": 30.3,
+      "mz": 377.7
+    },
+    "ly": 1.06,
+    "lz": 1.06,
+    "maxDimension": 779.7,
+    "restrained": false
+  },
+  {
+    "id": "F375",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 4624.5,
+      "my": 442,
+      "mz": 7.8
+    },
+    "ly": 2.47,
+    "lz": 2.47,
+    "maxDimension": 695.5,
+    "restrained": false
+  },
+  {
+    "id": "F376",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 489.9,
+      "my": 16.8,
+      "mz": 185.3
+    },
+    "ly": 2.17,
+    "lz": 2.17,
+    "maxDimension": 637.4,
+    "restrained": true
+  },
+  {
+    "id": "F377",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 8477.3,
+      "my": 24.4,
+      "mz": 546.2
+    },
+    "ly": 1.09,
+    "lz": 1.91,
+    "maxDimension": 797.5,
+    "restrained": false
+  },
+  {
+    "id": "F378",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 3186.4,
+      "my": 1584.5,
+      "mz": 8.3
+    },
+    "ly": 0.5,
+    "lz": 0.54,
+    "maxDimension": 718.2,
+    "restrained": false
+  },
+  {
+    "id": "F379",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 5178.6,
+      "my": 51.3,
+      "mz": 246.8
+    },
+    "ly": 2.18,
+    "lz": 1.61,
+    "maxDimension": 663.2,
+    "restrained": false
+  },
+  {
+    "id": "F380",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 1606.7,
+      "my": 1369.1,
+      "mz": 40.7
+    },
+    "ly": 1.06,
+    "lz": 2.78,
+    "maxDimension": 737.8,
+    "restrained": true
+  },
+  {
+    "id": "F381",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 1267.7,
+      "my": 296.1,
+      "mz": 101.2
+    },
+    "ly": 1.16,
+    "lz": 0.5,
+    "maxDimension": 645.7,
+    "restrained": true
+  },
+  {
+    "id": "F382",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 5870.6,
+      "my": 1142,
+      "mz": 19.7
+    },
+    "ly": 2.44,
+    "lz": 2.44,
+    "maxDimension": 972.8,
+    "restrained": false
+  },
+  {
+    "id": "F383",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 113.6,
+      "my": 969.8,
+      "mz": 23.9
+    },
+    "ly": 1.89,
+    "lz": 1.89,
+    "maxDimension": 809.2,
+    "restrained": false
+  },
+  {
+    "id": "F384",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 3660.3,
+      "my": 56.6,
+      "mz": 363.2
+    },
+    "ly": 1.95,
+    "lz": 1.95,
+    "maxDimension": 978.7,
+    "restrained": true
+  },
+  {
+    "id": "F385",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 2238.4,
+      "my": 1320.6,
+      "mz": 606.9
+    },
+    "ly": 0.65,
+    "lz": 2.07,
+    "maxDimension": 840,
+    "restrained": false
+  },
+  {
+    "id": "F386",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 1737.1,
+      "my": 146.8,
+      "mz": 6.4
+    },
+    "ly": 0.58,
+    "lz": 2.65,
+    "maxDimension": 879.4,
+    "restrained": false
+  },
+  {
+    "id": "F387",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 5512.8,
+      "my": 135.9,
+      "mz": 1145.6
+    },
+    "ly": 1.6,
+    "lz": 0.5,
+    "maxDimension": 813.8,
+    "restrained": false
+  },
+  {
+    "id": "F388",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 5299.2,
+      "my": 775.9,
+      "mz": 40.9
+    },
+    "ly": 2.75,
+    "lz": 0.81,
+    "maxDimension": 967.2,
+    "restrained": true
+  },
+  {
+    "id": "F389",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 119,
+      "my": 24.9,
+      "mz": 17.6
+    },
+    "ly": 11.44,
+    "lz": 11.44,
+    "maxDimension": 177.7,
+    "restrained": false
+  },
+  {
+    "id": "F390",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 86,
+      "my": 118.6,
+      "mz": 52.6
+    },
+    "ly": 11.03,
+    "lz": 11.03,
+    "maxDimension": 236.9,
+    "restrained": true
+  },
+  {
+    "id": "F391",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 304.6,
+      "my": 15.3,
+      "mz": 43.1
+    },
+    "ly": 7.94,
+    "lz": 11.03,
+    "maxDimension": 233.5,
+    "restrained": false
+  },
+  {
+    "id": "F392",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 99.8,
+      "my": 138,
+      "mz": 35.3
+    },
+    "ly": 6.96,
+    "lz": 10.57,
+    "maxDimension": 238.9,
+    "restrained": false
+  },
+  {
+    "id": "F393",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 152,
+      "my": 42.7,
+      "mz": 13.9
+    },
+    "ly": 1.74,
+    "lz": 12.13,
+    "maxDimension": 243,
+    "restrained": false
+  },
+  {
+    "id": "F394",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 137.2,
+      "my": 60.9,
+      "mz": 5.6
+    },
+    "ly": 1.78,
+    "lz": 10.93,
+    "maxDimension": 192.5,
+    "restrained": true
+  },
+  {
+    "id": "F395",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 503.9,
+      "my": 45.7,
+      "mz": 28.3
+    },
+    "ly": 11.07,
+    "lz": 11.07,
+    "maxDimension": 381.9,
+    "restrained": false
+  },
+  {
+    "id": "F396",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 984.4,
+      "my": 146.8,
+      "mz": 112.2
+    },
+    "ly": 10.14,
+    "lz": 10.14,
+    "maxDimension": 363.4,
+    "restrained": false
+  },
+  {
+    "id": "F397",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 296.9,
+      "my": 16,
+      "mz": 524.2
+    },
+    "ly": 12.16,
+    "lz": 12.16,
+    "maxDimension": 363.2,
+    "restrained": true
+  },
+  {
+    "id": "F398",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 384,
+      "my": 37.4,
+      "mz": 443.3
+    },
+    "ly": 13.52,
+    "lz": 5.32,
+    "maxDimension": 321.3,
+    "restrained": false
+  },
+  {
+    "id": "F399",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 195.1,
+      "my": 38.4,
+      "mz": 7
+    },
+    "ly": 10.47,
+    "lz": 3.97,
+    "maxDimension": 321.9,
+    "restrained": false
+  },
+  {
+    "id": "F400",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 1784,
+      "my": 67.7,
+      "mz": 9.6
+    },
+    "ly": 14.56,
+    "lz": 12.13,
+    "maxDimension": 366.5,
+    "restrained": false
+  },
+  {
+    "id": "F401",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 370.2,
+      "my": 302.6,
+      "mz": 141.3
+    },
+    "ly": 10.29,
+    "lz": 12.2,
+    "maxDimension": 370.5,
+    "restrained": true
+  },
+  {
+    "id": "F402",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 2497.9,
+      "my": 495.3,
+      "mz": 18.4
+    },
+    "ly": 12,
+    "lz": 12,
+    "maxDimension": 556.2,
+    "restrained": false
+  },
+  {
+    "id": "F403",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 3769.6,
+      "my": 558.9,
+      "mz": 80.7
+    },
+    "ly": 10.07,
+    "lz": 10.07,
+    "maxDimension": 477.6,
+    "restrained": false
+  },
+  {
+    "id": "F404",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 123.4,
+      "my": 13.4,
+      "mz": 776.9
+    },
+    "ly": 14.31,
+    "lz": 14.31,
+    "maxDimension": 437.1,
+    "restrained": true
+  },
+  {
+    "id": "F405",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 4209.7,
+      "my": 75.7,
+      "mz": 10.9
+    },
+    "ly": 5.07,
+    "lz": 10.47,
+    "maxDimension": 532.4,
+    "restrained": false
+  },
+  {
+    "id": "F406",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 92.9,
+      "my": 53.9,
+      "mz": 8.7
+    },
+    "ly": 7.89,
+    "lz": 10.45,
+    "maxDimension": 491.2,
+    "restrained": false
+  },
+  {
+    "id": "F407",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 3202.2,
+      "my": 483.8,
+      "mz": 142.1
+    },
+    "ly": 5.16,
+    "lz": 14.2,
+    "maxDimension": 475.4,
+    "restrained": false
+  },
+  {
+    "id": "F408",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 1287,
+      "my": 226.6,
+      "mz": 511.4
+    },
+    "ly": 11.03,
+    "lz": 2.28,
+    "maxDimension": 460.3,
+    "restrained": true
+  },
+  {
+    "id": "F409",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 7229,
+      "my": 117.9,
+      "mz": 34.6
+    },
+    "ly": 11,
+    "lz": 3.23,
+    "maxDimension": 494,
+    "restrained": true
+  },
+  {
+    "id": "F410",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 207.7,
+      "my": 273.1,
+      "mz": 557.5
+    },
+    "ly": 10.98,
+    "lz": 10.98,
+    "maxDimension": 725.2,
+    "restrained": false
+  },
+  {
+    "id": "F411",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 1727.2,
+      "my": 1092.3,
+      "mz": 25.4
+    },
+    "ly": 10.48,
+    "lz": 10.48,
+    "maxDimension": 778.6,
+    "restrained": false
+  },
+  {
+    "id": "F412",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 884.8,
+      "my": 2005.1,
+      "mz": 459.1
+    },
+    "ly": 10.59,
+    "lz": 10.59,
+    "maxDimension": 684.2,
+    "restrained": true
+  },
+  {
+    "id": "F413",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 1276.2,
+      "my": 398.5,
+      "mz": 11.1
+    },
+    "ly": 7.86,
+    "lz": 13.47,
+    "maxDimension": 623.9,
+    "restrained": false
+  },
+  {
+    "id": "F414",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 284.9,
+      "my": 19.3,
+      "mz": 783.4
+    },
+    "ly": 8.52,
+    "lz": 14.36,
+    "maxDimension": 630.8,
+    "restrained": false
+  },
+  {
+    "id": "F415",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 139.1,
+      "my": 220.5,
+      "mz": 99.9
+    },
+    "ly": 4.11,
+    "lz": 10.23,
+    "maxDimension": 675.4,
+    "restrained": false
+  },
+  {
+    "id": "F416",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 744.6,
+      "my": 722.9,
+      "mz": 38
+    },
+    "ly": 12.38,
+    "lz": 2.4,
+    "maxDimension": 754.6,
+    "restrained": true
+  },
+  {
+    "id": "F417",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 126.6,
+      "my": 1166.5,
+      "mz": 9.3
+    },
+    "ly": 14.02,
+    "lz": 9.99,
+    "maxDimension": 728.7,
+    "restrained": true
+  },
+  {
+    "id": "F418",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 80.3,
+      "my": 47.3,
+      "mz": 158.2
+    },
+    "ly": 11.92,
+    "lz": 11.92,
+    "maxDimension": 916.5,
+    "restrained": false
+  },
+  {
+    "id": "F419",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 135.4,
+      "my": 1755.6,
+      "mz": 445.9
+    },
+    "ly": 12.13,
+    "lz": 12.13,
+    "maxDimension": 878.6,
+    "restrained": false
+  },
+  {
+    "id": "F420",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 119.5,
+      "my": 295.5,
+      "mz": 25.1
+    },
+    "ly": 14.63,
+    "lz": 14.63,
+    "maxDimension": 844.6,
+    "restrained": true
+  },
+  {
+    "id": "F421",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 3358.1,
+      "my": 705,
+      "mz": 6.1
+    },
+    "ly": 12.3,
+    "lz": 14.7,
+    "maxDimension": 994.1,
+    "restrained": false
+  },
+  {
+    "id": "F422",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 625.3,
+      "my": 858.8,
+      "mz": 64.9
+    },
+    "ly": 13.97,
+    "lz": 7.87,
+    "maxDimension": 966.3,
+    "restrained": false
+  },
+  {
+    "id": "F423",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 5354.7,
+      "my": 115,
+      "mz": 12.3
+    },
+    "ly": 11.21,
+    "lz": 8.83,
+    "maxDimension": 954.8,
+    "restrained": false
+  },
+  {
+    "id": "F424",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 3045.5,
+      "my": 58.3,
+      "mz": 736.3
+    },
+    "ly": 11.86,
+    "lz": 6.31,
+    "maxDimension": 878.7,
+    "restrained": true
+  },
+  {
+    "id": "F425",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 907.6,
+      "my": 11.7,
+      "mz": 7.7
+    },
+    "ly": 14.71,
+    "lz": 9.52,
+    "maxDimension": 839.3,
+    "restrained": true
+  },
+  {
+    "id": "F426",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 139.3,
+      "my": 18.1,
+      "mz": 35.6
+    },
+    "ly": 3.66,
+    "lz": 3.66,
+    "maxDimension": 141.1,
+    "restrained": false
+  },
+  {
+    "id": "F427",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 404.7,
+      "my": 50.2,
+      "mz": 37.6
+    },
+    "ly": 4.76,
+    "lz": 4.76,
+    "maxDimension": 169.9,
+    "restrained": false
+  },
+  {
+    "id": "F428",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 196.2,
+      "my": 166.7,
+      "mz": 15.1
+    },
+    "ly": 3.86,
+    "lz": 3.86,
+    "maxDimension": 224.7,
+    "restrained": true
+  },
+  {
+    "id": "F429",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 805.8,
+      "my": 43.2,
+      "mz": 9.1
+    },
+    "ly": 0.62,
+    "lz": 3.13,
+    "maxDimension": 206.3,
+    "restrained": false
+  },
+  {
+    "id": "F430",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 932.2,
+      "my": 27.1,
+      "mz": 10.2
+    },
+    "ly": 3.51,
+    "lz": 5.72,
+    "maxDimension": 193,
+    "restrained": false
+  },
+  {
+    "id": "F431",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 92.6,
+      "my": 17,
+      "mz": 134.6
+    },
+    "ly": 1.79,
+    "lz": 5.23,
+    "maxDimension": 194.7,
+    "restrained": false
+  },
+  {
+    "id": "F432",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 115.4,
+      "my": 115.4,
+      "mz": 6
+    },
+    "ly": 1.46,
+    "lz": 3.52,
+    "maxDimension": 203.5,
+    "restrained": true
+  },
+  {
+    "id": "F433",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 368.5,
+      "my": 10.9,
+      "mz": 10.3
+    },
+    "ly": 4.68,
+    "lz": 3.95,
+    "maxDimension": 201.6,
+    "restrained": true
+  },
+  {
+    "id": "F434",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 3041.5,
+      "my": 15.2,
+      "mz": 154
+    },
+    "ly": 3.25,
+    "lz": 3.25,
+    "maxDimension": 394.5,
+    "restrained": false
+  },
+  {
+    "id": "F435",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 1806.7,
+      "my": 24.6,
+      "mz": 9.7
+    },
+    "ly": 3.36,
+    "lz": 3.36,
+    "maxDimension": 378.1,
+    "restrained": false
+  },
+  {
+    "id": "F436",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 2760,
+      "my": 175.1,
+      "mz": 5.8
+    },
+    "ly": 4.74,
+    "lz": 4.74,
+    "maxDimension": 355.3,
+    "restrained": true
+  },
+  {
+    "id": "F437",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 966.5,
+      "my": 357.7,
+      "mz": 119.5
+    },
+    "ly": 2.87,
+    "lz": 4.84,
+    "maxDimension": 366.4,
+    "restrained": false
+  },
+  {
+    "id": "F438",
+    "grade": "S355",
+    "family": "CFRHS",
+    "actions": {
+      "n": 207.9,
+      "my": 97.4,
+      "mz": 55.2
+    },
+    "ly": 3.34,
+    "lz": 2.63,
+    "maxDimension": 294.8,
+    "restrained": false
+  },
+  {
+    "id": "F439",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 2697.5,
+      "my": 176.7,
+      "mz": 13.1
+    },
+    "ly": 0.82,
+    "lz": 3.76,
+    "maxDimension": 396.7,
+    "restrained": false
+  },
+  {
+    "id": "F440",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 80.4,
+      "my": 201.6,
+      "mz": 486.1
+    },
+    "ly": 5.02,
+    "lz": 2.25,
+    "maxDimension": 390.5,
+    "restrained": true
+  },
+  {
+    "id": "F441",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 2708.6,
+      "my": 92.5,
+      "mz": 122.4
+    },
+    "ly": 3.68,
+    "lz": 3.68,
+    "maxDimension": 556.3,
+    "restrained": false
+  },
+  {
+    "id": "F442",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 239.9,
+      "my": 50.5,
+      "mz": 23.3
+    },
+    "ly": 3.57,
+    "lz": 3.57,
+    "maxDimension": 446.7,
+    "restrained": false
+  },
+  {
+    "id": "F443",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 89.1,
+      "my": 124.2,
+      "mz": 1099.5
+    },
+    "ly": 4.25,
+    "lz": 4.25,
+    "maxDimension": 476,
+    "restrained": true
+  },
+  {
+    "id": "F444",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 751.1,
+      "my": 1486.8,
+      "mz": 795.1
+    },
+    "ly": 5.34,
+    "lz": 2.17,
+    "maxDimension": 479.4,
+    "restrained": false
+  },
+  {
+    "id": "F445",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 6090.7,
+      "my": 685.2,
+      "mz": 199.4
+    },
+    "ly": 1.29,
+    "lz": 4.93,
+    "maxDimension": 576.8,
+    "restrained": false
+  },
+  {
+    "id": "F446",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 5050.5,
+      "my": 94.7,
+      "mz": 11.4
+    },
+    "ly": 1.61,
+    "lz": 3.73,
+    "maxDimension": 488.3,
+    "restrained": false
+  },
+  {
+    "id": "F447",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 788,
+      "my": 12.8,
+      "mz": 341.3
+    },
+    "ly": 5.28,
+    "lz": 5.89,
+    "maxDimension": 543.1,
+    "restrained": true
+  },
+  {
+    "id": "F448",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 81.7,
+      "my": 2045.1,
+      "mz": 5.9
+    },
+    "ly": 5.17,
+    "lz": 3.62,
+    "maxDimension": 579.1,
+    "restrained": true
+  },
+  {
+    "id": "F449",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 4374.9,
+      "my": 20.9,
+      "mz": 184.9
+    },
+    "ly": 3.87,
+    "lz": 3.87,
+    "maxDimension": 601.6,
+    "restrained": false
+  },
+  {
+    "id": "F450",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 81.7,
+      "my": 39.4,
+      "mz": 434.6
+    },
+    "ly": 3.57,
+    "lz": 3.57,
+    "maxDimension": 622.5,
+    "restrained": false
+  },
+  {
+    "id": "F451",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 3931.5,
+      "my": 30.1,
+      "mz": 149.8
+    },
+    "ly": 5.53,
+    "lz": 5.53,
+    "maxDimension": 733.7,
+    "restrained": true
+  },
+  {
+    "id": "F452",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 3238.1,
+      "my": 810.2,
+      "mz": 20
+    },
+    "ly": 4.56,
+    "lz": 3.67,
+    "maxDimension": 766.5,
+    "restrained": false
+  },
+  {
+    "id": "F453",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 527.4,
+      "my": 40.7,
+      "mz": 239
+    },
+    "ly": 5.83,
+    "lz": 1.56,
+    "maxDimension": 700,
+    "restrained": false
+  },
+  {
+    "id": "F454",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 591,
+      "my": 36.4,
+      "mz": 16.7
+    },
+    "ly": 1.63,
+    "lz": 3.6,
+    "maxDimension": 710.8,
+    "restrained": false
+  },
+  {
+    "id": "F455",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 5782.2,
+      "my": 192,
+      "mz": 339.7
+    },
+    "ly": 5.62,
+    "lz": 1.46,
+    "maxDimension": 720.1,
+    "restrained": true
+  },
+  {
+    "id": "F456",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 342.2,
+      "my": 233.7,
+      "mz": 157.6
+    },
+    "ly": 1.47,
+    "lz": 5.18,
+    "maxDimension": 656.8,
+    "restrained": true
+  },
+  {
+    "id": "F457",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 3938.3,
+      "my": 883.3,
+      "mz": 657.6
+    },
+    "ly": 3.14,
+    "lz": 3.14,
+    "maxDimension": 831.1,
+    "restrained": false
+  },
+  {
+    "id": "F458",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 217.5,
+      "my": 237.8,
+      "mz": 600.2
+    },
+    "ly": 4.88,
+    "lz": 4.88,
+    "maxDimension": 915,
+    "restrained": false
+  },
+  {
+    "id": "F459",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 733.5,
+      "my": 1345.5,
+      "mz": 10.1
+    },
+    "ly": 5.13,
+    "lz": 5.13,
+    "maxDimension": 937.4,
+    "restrained": true
+  },
+  {
+    "id": "F460",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 1489.1,
+      "my": 253,
+      "mz": 180.9
+    },
+    "ly": 5.49,
+    "lz": 3.23,
+    "maxDimension": 890.6,
+    "restrained": false
+  },
+  {
+    "id": "F461",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 1143,
+      "my": 2299.1,
+      "mz": 329.3
+    },
+    "ly": 0.92,
+    "lz": 5.92,
+    "maxDimension": 829.6,
+    "restrained": false
+  },
+  {
+    "id": "F462",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 2381.2,
+      "my": 1404.5,
+      "mz": 44
+    },
+    "ly": 3.76,
+    "lz": 0.7,
+    "maxDimension": 859.9,
+    "restrained": false
+  },
+  {
+    "id": "F463",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 208.8,
+      "my": 1257.1,
+      "mz": 344.9
+    },
+    "ly": 0.58,
+    "lz": 3.53,
+    "maxDimension": 948.7,
+    "restrained": true
+  },
+  {
+    "id": "F464",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 86.5,
+      "my": 15.3,
+      "mz": 73.4
+    },
+    "ly": 6.28,
+    "lz": 6.28,
+    "maxDimension": 191.3,
+    "restrained": false
+  },
+  {
+    "id": "F465",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 797.4,
+      "my": 12.3,
+      "mz": 26.5
+    },
+    "ly": 7.37,
+    "lz": 7.37,
+    "maxDimension": 206.5,
+    "restrained": false
+  },
+  {
+    "id": "F466",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 107.5,
+      "my": 82.2,
+      "mz": 14.5
+    },
+    "ly": 8.07,
+    "lz": 9.35,
+    "maxDimension": 204.3,
+    "restrained": false
+  },
+  {
+    "id": "F467",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 172.2,
+      "my": 152.7,
+      "mz": 20.6
+    },
+    "ly": 7.82,
+    "lz": 9.42,
+    "maxDimension": 213.8,
+    "restrained": false
+  },
+  {
+    "id": "F468",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 108.2,
+      "my": 58.9,
+      "mz": 44.6
+    },
+    "ly": 7.12,
+    "lz": 2.46,
+    "maxDimension": 164.9,
+    "restrained": false
+  },
+  {
+    "id": "F469",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 185.8,
+      "my": 18.2,
+      "mz": 91.6
+    },
+    "ly": 6.69,
+    "lz": 4.19,
+    "maxDimension": 216.5,
+    "restrained": true
+  },
+  {
+    "id": "F470",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 634.9,
+      "my": 17.4,
+      "mz": 26.8
+    },
+    "ly": 9.72,
+    "lz": 9.72,
+    "maxDimension": 363.9,
+    "restrained": false
+  },
+  {
+    "id": "F471",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 995.2,
+      "my": 174.8,
+      "mz": 21.3
+    },
+    "ly": 7.81,
+    "lz": 7.81,
+    "maxDimension": 359.5,
+    "restrained": false
+  },
+  {
+    "id": "F472",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 796.1,
+      "my": 297.4,
+      "mz": 493.9
+    },
+    "ly": 6.59,
+    "lz": 6.59,
+    "maxDimension": 392.6,
+    "restrained": true
+  },
+  {
+    "id": "F473",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 358.2,
+      "my": 29.2,
+      "mz": 406.4
+    },
+    "ly": 8.37,
+    "lz": 7.18,
+    "maxDimension": 362.9,
+    "restrained": false
+  },
+  {
+    "id": "F474",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 1972.1,
+      "my": 15.2,
+      "mz": 344.9
+    },
+    "ly": 9.43,
+    "lz": 6.69,
+    "maxDimension": 383.8,
+    "restrained": false
+  },
+  {
+    "id": "F475",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 1227.1,
+      "my": 121.3,
+      "mz": 85.3
+    },
+    "ly": 9.33,
+    "lz": 5.52,
+    "maxDimension": 305.5,
+    "restrained": false
+  },
+  {
+    "id": "F476",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 191.3,
+      "my": 279.9,
+      "mz": 14.8
+    },
+    "ly": 7.17,
+    "lz": 4.74,
+    "maxDimension": 385.4,
+    "restrained": true
+  },
+  {
+    "id": "F477",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 846.5,
+      "my": 393.3,
+      "mz": 39.3
+    },
+    "ly": 9.86,
+    "lz": 9.86,
+    "maxDimension": 450.4,
+    "restrained": false
+  },
+  {
+    "id": "F478",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 4253.9,
+      "my": 696.8,
+      "mz": 194.6
+    },
+    "ly": 8.83,
+    "lz": 8.83,
+    "maxDimension": 542.3,
+    "restrained": false
+  },
+  {
+    "id": "F479",
+    "grade": "S355",
+    "family": "CFSHS",
+    "actions": {
+      "n": 2363.2,
+      "my": 19.9,
+      "mz": 37.4
+    },
+    "ly": 9.1,
+    "lz": 9.1,
+    "maxDimension": 599.4,
+    "restrained": true
+  },
+  {
+    "id": "F480",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 7394.5,
+      "my": 94,
+      "mz": 326.8
+    },
+    "ly": 9.9,
+    "lz": 5.82,
+    "maxDimension": 532.6,
+    "restrained": false
+  },
+  {
+    "id": "F481",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 4236.4,
+      "my": 573,
+      "mz": 96.8
+    },
+    "ly": 3.11,
+    "lz": 7.35,
+    "maxDimension": 569.7,
+    "restrained": false
+  },
+  {
+    "id": "F482",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 5405.7,
+      "my": 327.7,
+      "mz": 722.5
+    },
+    "ly": 7.91,
+    "lz": 3.86,
+    "maxDimension": 480.7,
+    "restrained": false
+  },
+  {
+    "id": "F483",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 311.6,
+      "my": 1496.1,
+      "mz": 94
+    },
+    "ly": 4.82,
+    "lz": 7.22,
+    "maxDimension": 530.4,
+    "restrained": true
+  },
+  {
+    "id": "F484",
+    "grade": "S355",
+    "family": "HFCHS",
+    "actions": {
+      "n": 459.3,
+      "my": 86.6,
+      "mz": 741
+    },
+    "ly": 8.13,
+    "lz": 6.02,
+    "maxDimension": 515.7,
+    "restrained": true
+  },
+  {
+    "id": "F485",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 4313.7,
+      "my": 289.2,
+      "mz": 356.8
+    },
+    "ly": 9.92,
+    "lz": 9.92,
+    "maxDimension": 701.8,
+    "restrained": false
+  },
+  {
+    "id": "F486",
+    "grade": "S355",
+    "family": "HFEHS",
+    "actions": {
+      "n": 84.8,
+      "my": 36.1,
+      "mz": 29.1
+    },
+    "ly": 8.2,
+    "lz": 8.2,
+    "maxDimension": 794.4,
+    "restrained": false
+  },
+  {
+    "id": "F487",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 2255.1,
+      "my": 1995,
+      "mz": 31.3
+    },
+    "ly": 8.19,
+    "lz": 8.19,
+    "maxDimension": 678.9,
+    "restrained": true
+  },
+  {
+    "id": "F488",
+    "grade": "S355",
+    "family": "CFCHS",
+    "actions": {
+      "n": 1172.7,
+      "my": 234.9,
+      "mz": 367.2
+    },
+    "ly": 6.2,
+    "lz": 2.87,
+    "maxDimension": 670.6,
+    "restrained": false
+  },
+  {
+    "id": "F489",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 458.1,
+      "my": 53.9,
+      "mz": 875.3
+    },
+    "ly": 1.26,
+    "lz": 6.42,
+    "maxDimension": 721.3,
+    "restrained": false
+  },
+  {
+    "id": "F490",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 5483.7,
+      "my": 254.7,
+      "mz": 123.5
+    },
+    "ly": 8.62,
+    "lz": 1.15,
+    "maxDimension": 781.5,
+    "restrained": false
+  },
+  {
+    "id": "F491",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 610,
+      "my": 1519.9,
+      "mz": 237.2
+    },
+    "ly": 2.41,
+    "lz": 6.15,
+    "maxDimension": 750.4,
+    "restrained": true
+  },
+  {
+    "id": "F492",
+    "grade": "S355",
+    "family": "HFSHS",
+    "actions": {
+      "n": 1693.3,
+      "my": 798.6,
+      "mz": 77.2
+    },
+    "ly": 7.42,
+    "lz": 7.42,
+    "maxDimension": 844.9,
+    "restrained": false
+  },
+  {
+    "id": "F493",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 1298.6,
+      "my": 1352.5,
+      "mz": 102.3
+    },
+    "ly": 9.65,
+    "lz": 9.65,
+    "maxDimension": 973.8,
+    "restrained": false
+  },
+  {
+    "id": "F494",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 5284.6,
+      "my": 241.8,
+      "mz": 18.8
+    },
+    "ly": 8.88,
+    "lz": 8.88,
+    "maxDimension": 981.3,
+    "restrained": true
+  },
+  {
+    "id": "F495",
+    "grade": "S355",
+    "family": "HFRHS",
+    "actions": {
+      "n": 1279.4,
+      "my": 170.5,
+      "mz": 555.2
+    },
+    "ly": 6.22,
+    "lz": 3.5,
+    "maxDimension": 936.2,
+    "restrained": false
+  },
+  {
+    "id": "F496",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 1288.9,
+      "my": 1160.6,
+      "mz": 65.5
+    },
+    "ly": 6.05,
+    "lz": 2.26,
+    "maxDimension": 866.6,
+    "restrained": false
+  },
+  {
+    "id": "F497",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 3181.7,
+      "my": 23,
+      "mz": 623.7
+    },
+    "ly": 1.97,
+    "lz": 8.3,
+    "maxDimension": 995.2,
+    "restrained": false
+  },
+  {
+    "id": "F498",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 597.5,
+      "my": 1155.8,
+      "mz": 277.7
+    },
+    "ly": 9.28,
+    "lz": 6.31,
+    "maxDimension": 842.1,
+    "restrained": false
+  },
+  {
+    "id": "F499",
+    "grade": "S355",
+    "family": "UB",
+    "actions": {
+      "n": 343.5,
+      "my": 2447.8,
+      "mz": 475.9
+    },
+    "ly": 7.97,
+    "lz": 9.69,
+    "maxDimension": 946.9,
+    "restrained": true
+  },
+  {
+    "id": "F500",
+    "grade": "S355",
+    "family": "UC",
+    "actions": {
+      "n": 4874.4,
+      "my": 707,
+      "mz": 64.4
+    },
+    "ly": 7.61,
+    "lz": 3.04,
+    "maxDimension": 812.3,
+    "restrained": true
+  }
+]

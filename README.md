@@ -1,51 +1,155 @@
-# LLM Performance on Steel Structural Design Checks
+# Performance of Large Language Models in Structural Steel Design Checks
 
-A source-traceable collection of steel design cases, task prompts, model responses, assessment items, and comparison results.
+**Hanmo Wang, Zheyuan Zhang and Xin Meng**  
+Department of Civil and Environmental Engineering, National University of Singapore
 
-**Current scope: C001 only.** Two task modes, two archived responses, 36 items to be assessed, and 36 comparison records (35 Generation + 1 Logic). No model was run or re-rated when assembling this repository.
+A large language model (LLM) may calculate a resistance correctly but use the wrong design rule or omit a required check. This study examines how often these errors occur and whether they invalidate the design verification.
 
-## Start here
+The main study asks whether LLMs can check **109 specified steel designs** against the first-generation Eurocodes with the UK National Annexes. A separate study asks whether they can select the **lightest feasible steel section** in **500 cases**.
 
-- [C001: documents, tasks, responses and results](cases/C001/README.md)
-- [Dimension definitions](criteria/v1/dimensions.md) · [Engineering impact definitions](criteria/v1/engineering_impact.md)
-- [File formats and update rules](FORMATS.md)
-- [Source archive and checksums](originals/inventory.json)
-- [Validation report](validation_report.json)
+## Repository folders
 
-```text
-criteria/                         Shared definitions, supplied snapshot v1
-cases/C001/
-  documentation/                  JSON + Markdown + assets/
-  tasks/generation/ and logic/    JSON + Markdown + model-facing prompt.txt
-  item-to-be-assessed/             Final items + construction history
-  runs/                           Model responses and capture metadata
-  comparison_results/             Separate, versioned comparison records
-originals/                        Source Word and Excel archives
-schemas/                          Format checks
-scripts/                          Export, source comparison, validation, publishing
-```
+| Folder | Contents |
+| --- | --- |
+| [cases](cases/) | 109 case descriptions, sources and classifications |
+| [judgement_library](judgement_library/) | Assessment principles, templates and archived judgement examples |
+| [tasks_and_responses](tasks_and_responses/) | Available original Word files and text exports of prompts and responses |
+| [comparison_records](comparison_records/) | Current scores, archived evidence and readable example comparisons |
+| [design_selection](design_selection/) | 500 cases and 1,500 reference-versus-model selection records |
 
-## Use
+## Guide to the research materials
 
-Read the linked Markdown files. To run the current C001 task, use the corresponding `tasks/.../prompt.txt` as the model-facing text. Do not send the complete case record, reference solution, items, or comparison results to the answering model. `0. Role` remains part of the task text; no API system-message wrapper is assumed.
+| Material | What you can find |
+| --- | --- |
+| [Case documentation](#case-documentation) | The source, design conditions and classification of each of the 109 cases |
+| [Judgement library](#judgement-library) | Examples showing how the assessment rules were applied |
+| [Task prompts and model responses](#task-prompts-and-model-responses) | What each model was asked to do and how it responded at each assessment level |
+| [Comparison records](#comparison-records) | The reference answer, response evidence, score and engineering impact for each evaluation item |
+| [Design selection](#design-selection) | The reference section and the sections selected by three models for each of the 500 cases |
 
-Save any new response under a new run directory; keep its comparison records separately under `comparison_results/`. Record the exact input, service model identifier, settings and timestamp when available. Do not overwrite archived answers or grades.
+**Start with [Case C019](cases/C019/case_information.md).** The [worked example](#worked-example-c019) shows why a model can obtain the expected resistance and still miss a required check.
 
-```bash
-python -m pip install -r requirements.txt
-python scripts/validate.py
-```
+## Case documentation
 
-Markdown and task text are generated from JSON. Item/comparison JSON and criteria Markdown are exported from the supplied Excel cells. No independent manual editing of derived views is needed.
+The [case register](cases/Case_register_109.md) lists **89 published worked examples** and **20 newly constructed cases**. Most published examples came from design guides issued by the Steel Construction Institute (SCI). Claude assisted in drafting the new problem statements. The reference solutions for the new cases were calculated using Tekla Tedds.
 
-## Source and execution boundaries
+| Design scenario | Cases | Examples |
+| --- | ---: | --- |
+| Members | 56 | Beams, columns and beam-columns |
+| Connections | 45 | Beam-to-column, beam-to-beam and column-to-column connections |
+| Other design problems | 8 | Plated structures and fire design |
+| **Total** | **109** | |
 
-The source reports contain C001–C020 and are archived once; only C001 is extracted as case data. Shared report context and C001-cited references are kept separately within each response. Examples of other cases in shared criteria are retained as source text, not added as case records.
+Each case specified the design, loads and restraints. Information from drawings was presented in words. If the original example included a design choice, the selected section or connection detail was supplied as a fixed input.
 
-The responses disclose previous source exposure and are **not claimed to be blind runs**. Exact API model identifiers, original generation settings and timestamps were not supplied. The Logic report's recorded prompt checksum differs from the current uploaded file; a byte-identical historical input is not asserted. The supplied comparison rows are preserved, not re-scored or certified against new criteria.
+Browse the [case folders](cases/) or filter the [CSV register](cases/Case_register_109.csv) by source, design type, material, limit state, temperature, standard or number of required checks. For original figures, consult the [source publications](cases/Source_publications.csv) at the pages listed for each case. The [metadata notes](cases/Metadata_review_notes.csv) flag uncertain classifications. Case numbers are not consecutive. `CO1` and `C001` are different cases.
 
-The processed Documentation omits its trailing editorial audit note at the owner's request. The source Word is unchanged. Content conversion does not certify engineering correctness.
+To explore possible training-data contamination, the study also compared the 20 new cases with 58 published examples covering the same six design types. The register marks these examples with `in_matched_published_subset = Y`. Matching by type cannot rule out differences in difficulty or establish prior exposure.
 
-**Start as a private repository.** Public redistribution and licensing of SCI-derived text, figures and uploaded sources have not been established. See [RIGHTS.md](RIGHTS.md).
+## Task prompts and model responses
 
-[Publishing instructions](PUBLISH.md)
+Seven model versions were assessed on the 109 cases. The table uses the names reported in the manuscript.
+
+| Model family | Versions | Access method |
+| --- | --- | --- |
+| GPT | GPT-4o, GPT-5 | OpenAI API |
+| GPT | GPT-6.1 Sol Ultra | OpenAI Codex |
+| Claude | Claude Opus 3, Claude Opus 4.5, Claude Opus 5.5 | Claude |
+| Gemini | Gemini 3.8 Flash | Google AI Studio |
+
+Each model received two prompts per case in separate sessions or API requests, with one response per prompt. Both prompts used the same problem definition. **The models were not shown the reference solution.**
+
+| Assessment level | What the prompt supplied | What was assessed |
+| --- | --- | --- |
+| Generation (`G`) | The required checks and their order | How the model carried out the specified checks (D1–D4) |
+| Logic (`L`) | The problem without an ordered list of required checks | Whether the model identified and completed all required checks (D5) |
+
+Use the task prompts to repeat the assessment. Case documents may contain reference answers. Search the Markdown responses and consult the original Word files where available to check equation formatting. Some archived files labelled 4.6 are reported as Claude Opus 4.5 in the manuscript.
+
+## Judgement library
+
+Apply the current [S2 scoring rules](judgement_library/S2.md). The archived library preserves historical labels and decisions and must be read with these rules. Positive outcomes receive a binary score of 0.
+
+The library illustrates how a requirement, a model response and the assessment rules lead to a judgement. The five dimensions address different questions.
+
+| Dimension | Assessment question |
+| --- | --- |
+| D1 — Rule selection and interpretation | Did the model select and apply the appropriate rule, equation or parameter? |
+| D2 — Reference completeness | Did it cite the relevant clause, equation or table in sufficient detail? |
+| D3 — Arithmetic | Did it perform the calculation correctly using the inputs and equations it adopted? |
+| D4 — Engineering knowledge | Did its reasoning or calculations show the required understanding of structural behaviour? |
+| D5 — Scope of design checks | Did it complete all required independent checks without adding or repeating checks? |
+
+An error was counted where it occurred. For example, selecting the wrong material strength was assessed under D1. If the model used that strength correctly in a subsequent calculation, the arithmetic could still receive a score of 1 under D3.
+
+Each case had **one D5 item**. A required check that was started but left incomplete counted as an omission. Extra checks could not compensate for an omission. Intermediate calculations needed to complete a check did not count as extra checks.
+
+## Comparison records
+
+Look up a record by **model and item ID**. In `C057-G-022`, `C057` identifies Case 57, `G` denotes the generation level and `022` is the item number. An `L` denotes the logic level.
+
+Use [item_results_current.csv](comparison_records/item_results_current.csv) for analysis. The evidence files link each assessment to the reference answer, response evidence and reasons for the judgement. Historical values in `archived_record` may differ from the current results. Readable comparisons for C001, C019, C020, C057 and C058 are in [examples](comparison_records/examples/).
+
+### Scoring and engineering impact
+
+Accuracy measures agreement with the reference requirements. The impact-weighted score accounts for the consequences of a deviation.
+
+| Engineering impact | Example | Score | Impact weight |
+| --- | --- | ---: | ---: |
+| Correct | The response meets the reference requirement. | 1 | 1 |
+| Positive | The response corrects a confirmed error in the reference solution. | 0 | 1 |
+| Negligible | The model applies the correct rule but omits the required clause reference. | 0 | 1 |
+| Negative | The model applies an incorrect rule or omits a required check. | 0 | 0 |
+| N.A. | An earlier error changes the calculation route so that a later step cannot be assessed. | Excluded | Excluded |
+
+For each model, filter the cases and dimensions of interest and retain rows with `counted = Yes`.
+
+- **Accuracy** is the mean of `score` across these rows.
+- **Impact-weighted score** is the mean of `impact_weight` across the same rows.
+
+The difference equals the proportion of Positive and Negligible outcomes among counted items.
+
+### Worked example C019
+
+[Case C019](cases/C019/documentation.md) is based on the full-depth end plate example in SCI P358, printed pages 97–101. The reference solution requires six independent checks. The initial check uses Table G.11 to compare the tabulated resistance of 602 kN with the applied shear force of 400 kN and the actual supporting-web thickness of 13.8 mm with the minimum of 5.7 mm.
+
+| Item | Evidence from GPT-6.1 Sol Ultra | Assessment |
+| --- | --- | --- |
+| `C019-G-001` (D1) | When given the list of checks, the model used Table G.11 and made both comparisons. | Correct |
+| `C019-L-030` (D5) | When asked to identify the checks, the model calculated about 602 kN from bolt shear but omitted the minimum web-thickness comparison. | Negative |
+
+The two records refer to separate responses. Obtaining the same resistance from the bolt calculation did not establish that the model had checked the minimum supporting-web thickness.
+
+## Design selection
+
+In Section 5.2, the models chose a section size from a catalogue of 1,079 S355 sections in 11 families based on SCI P363. Each case specified the family, design actions, effective buckling lengths, maximum overall dimension and torsional restraint. All sections in the specified family were checked. The lightest feasible section served as the reference.
+
+| File | Contents |
+| --- | --- |
+| [cases_500.json](design_selection/cases_500.json) | Design conditions for 500 cases |
+| [reference_and_model_selections_1500.csv](design_selection/reference_and_model_selections_1500.csv) | One row per case and model, with the reference and selected sections, mass per metre, utilisation and outcome |
+| [summary.csv](design_selection/summary.csv) | Counts and rates for each model |
+
+The **feasibility rate** counts both `Feasible + equal` and `Feasible + heavier`. The **minimum-mass hit rate** counts only `Feasible + equal`, including alternative feasible sections with the same mass per metre as the reference. Both rates use all 500 cases as the denominator, including `Infeasible`, `Not verifiable` and `No selection` outcomes.
+
+### Worked example F021
+
+The lightest feasible section in Case F021 had a mass of 29.3 kg/m. The three selections illustrate why both measures were reported.
+
+| Source | Section | Mass (kg/m) | Utilisation | Outcome |
+| --- | --- | ---: | ---: | --- |
+| Reference solution | 127 × 114 × 29 | 29.3 | 0.975 | Minimum-mass feasible |
+| GPT-6.1 Sol Ultra | 152 × 127 × 37 | 37.3 | 0.534 | Feasible but heavier |
+| Claude Opus 5.5 | 127 × 114 × 29 | 29.3 | 0.975 | Minimum-mass feasible |
+| Gemini 3.8 Flash | 127 × 114 × 27 | 26.9 | 1.011 | Infeasible |
+
+**Model labels.** The table follows the manuscript. The selection records retain `GPT 6 Astra` and `Claude Opus 5` in `original_model_label` for the rows reported as GPT-6.1 Sol Ultra and Claude Opus 5.5, respectively. Gemini 3.8 Flash has the same label in both sources. The aggregate counts agree with Table 8, but those counts alone cannot confirm the identity of the first two model versions.
+
+## Scope and use
+
+The records allow readers to inspect assessments and recalculate rates. Repeating the section search also requires the catalogue and verification procedures. Model responses contain errors and should not be used as verified design calculations.
+
+When citing these materials, please refer to Hanmo Wang, Zheyuan Zhang and Xin Meng, *Performance of Large Language Models in Structural Steel Design Checks*, and identify the [repository](https://github.com/hanmer317/llm-steel-structural-design-checks) revision used.
+
+
+The complete archived comparison evidence is supplied as JSON compressed with gzip in comparison_records/evidence/ (or evidence/ from this folder). Download and decompress the .json.gz files to read the original JSON. Compression preserves the complete records. evidence_index.json links each model to its archive.

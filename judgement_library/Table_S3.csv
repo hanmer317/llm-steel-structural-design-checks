@@ -1,0 +1,13 @@
+﻿Category,Definition,Example
+1. Definition of a specific check,Whether a particular check is required and what it must cover.,"Determine whether the beam web requires a separate shear buckling check.
+(C005-G-026)"
+2. Design inputs,"Selection of material properties, geometric data, design actions and factors used in the calculation.","Select the yield strength for the specified steel grade and flange thickness.
+(C001-G-003)"
+3. Calculation route,Choice of calculation method and the effects to include under the specified conditions.,"Determine whether second-order effects may be neglected for the given load combination.
+(C057-G-022)"
+4. Equation selection,Selection and application of the equation for a particular check.,"Apply the yield-line equation for column-web tying resistance with the prescribed bolt-hole deduction.
+(C020-G-039)"
+5. Resistance and design limits,Selection of the governing resistance or the limit to be applied in a check.,"Apply both upper bounds on the reduction factor for lateral torsional buckling.
+(C007-G-052)"
+6. Other,"Other code requirements, such as the sequence of fabrication or erection operations.","Establish that welding must be completed before the final tightening of preloaded bolts.
+(C114-G-006)"

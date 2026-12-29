@@ -1,0 +1,37 @@
+[
+  {
+    "model": "Claude Opus 5.5",
+    "file": "evidence/claude_opus_5_5.json.gz",
+    "rows": 3147
+  },
+  {
+    "model": "GPT-4o",
+    "file": "evidence/gpt_4o.json.gz",
+    "rows": 3157
+  },
+  {
+    "model": "GPT-5",
+    "file": "evidence/gpt_5.json.gz",
+    "rows": 3157
+  },
+  {
+    "model": "GPT-6.1 Sol Ultra",
+    "file": "evidence/gpt_6_1_sol_ultra.json.gz",
+    "rows": 3147
+  },
+  {
+    "model": "Gemini 3.8 Flash",
+    "file": "evidence/gemini_3_8_flash.json.gz",
+    "rows": 3147
+  },
+  {
+    "model": "Claude Opus 3",
+    "file": "evidence/claude_opus_3.json.gz",
+    "rows": 3157
+  },
+  {
+    "model": "Claude Opus 4.5",
+    "file": "evidence/claude_opus_4_5.json.gz",
+    "rows": 3157
+  }
+]
